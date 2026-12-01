@@ -1,0 +1,11 @@
+defaults:
+  - model: small
+  - tokenizer: small
+
+# model_path: models/model.npz
+models_nr: [0]
+
+log_file: ???
+input_folder: datasets/qarith/encoded
+
+seed: 42

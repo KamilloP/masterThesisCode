@@ -1,0 +1,9 @@
+beam: [Qed. <RESPONSE_3>,
+apply <RESPONSE_3>,
+]
+topk: [Qed. <CONST_2> forall n_iff_iff_le. <RESPONSE_3>,
+Qed. <RESPONSE_3>,
+]
+topp: [Qed. <RESPONSE_3>,
+Qed. <RESPONSE_3>,
+]

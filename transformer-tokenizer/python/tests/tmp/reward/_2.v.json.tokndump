@@ -1,0 +1,2736 @@
+{
+  "error_count": 0,
+  "proofs": [
+    {
+      "name": "cancel_of_to",
+      "consts": [
+        {
+          "name": "of_nat",
+          "of_type": "forall n:Ind(Corelib.Init.Datatypes.nat,0),\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))"
+        },
+        {
+          "name": "to_nat",
+          "of_type": "forall pat:(Ind(Corelib.Init.Datatypes.prod,0)\n            Ind(Corelib.Init.Datatypes.nat,0)\n            Ind(Corelib.Init.Datatypes.nat,0)),\n Ind(Corelib.Init.Datatypes.nat,0)"
+        }
+      ],
+      "responses": [
+        {
+          "text_range": {
+            "start": { "line": 30, "character": 0 },
+            "end": { "line": 30, "character": 6 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0)\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))\n (Cst((_2.of_nat)) (Cst((_2.to_nat)) p)) p)"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Proof_start" ],
+          "response": "Proof."
+        },
+        {
+          "text_range": {
+            "start": { "line": 31, "character": 2 },
+            "end": { "line": 31, "character": 71 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0)\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))\n (Cst((_2.of_nat)) (Cst((_2.to_nat)) p)) p)"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "enough (H : forall n p, to_nat p = n -> of_nat n = p) by now apply H."
+        },
+        {
+          "text_range": {
+            "start": { "line": 32, "character": 2 },
+            "end": { "line": 32, "character": 10 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                }
+              ],
+              "of_type": "forall n:Ind(Corelib.Init.Datatypes.nat,0),\n forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n           Ind(Corelib.Init.Datatypes.nat,0)\n           Ind(Corelib.Init.Datatypes.nat,0)),\n  ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n    (Cst((_2.to_nat)) #1) #2) ->\n  (Ind(Corelib.Init.Logic.eq,0)\n   (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0))\n   (Cst((_2.of_nat)) #3) #2))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "intro n."
+        },
+        {
+          "text_range": {
+            "start": { "line": 32, "character": 11 },
+            "end": { "line": 32, "character": 35 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                },
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                }
+              ],
+              "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "induction n as [|n IHn]."
+        },
+        {
+          "text_range": {
+            "start": { "line": 33, "character": 2 },
+            "end": { "line": 33, "character": 3 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                }
+              ],
+              "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) Constr(Corelib.Init.Datatypes.nat,0,1)) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) Constr(Corelib.Init.Datatypes.nat,0,1)) #2))"
+            },
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                },
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+                }
+              ],
+              "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) (Constr(Corelib.Init.Datatypes.nat,0,2) n)) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) (Constr(Corelib.Init.Datatypes.nat,0,2) n)) #2))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Bullet" ],
+          "response": "-"
+        },
+        {
+          "text_range": {
+            "start": { "line": 33, "character": 4 },
+            "end": { "line": 33, "character": 27 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                }
+              ],
+              "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) Constr(Corelib.Init.Datatypes.nat,0,1)) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) Constr(Corelib.Init.Datatypes.nat,0,1)) #2))"
+            }
+          ],
+          "goals_other": {
+            "stack": [
+              [
+                [],
+                [
+                  {
+                    "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) (Constr(Corelib.Init.Datatypes.nat,0,2) n)) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) (Constr(Corelib.Init.Datatypes.nat,0,2) n)) #2))",
+                    "hyps": [
+                      {
+                        "names": [ "p" ],
+                        "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                      },
+                      {
+                        "names": [ "n" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "IHn" ],
+                        "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+                      }
+                    ]
+                  }
+                ]
+              ]
+            ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Tactic" ],
+          "response": "now intros [[|?] [|?]]."
+        },
+        {
+          "text_range": {
+            "start": { "line": 34, "character": 2 },
+            "end": { "line": 34, "character": 3 }
+          },
+          "goals": [],
+          "goals_other": {
+            "stack": [
+              [
+                [],
+                [
+                  {
+                    "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) (Constr(Corelib.Init.Datatypes.nat,0,2) n)) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) (Constr(Corelib.Init.Datatypes.nat,0,2) n)) #2))",
+                    "hyps": [
+                      {
+                        "names": [ "p" ],
+                        "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                      },
+                      {
+                        "names": [ "n" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "IHn" ],
+                        "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+                      }
+                    ]
+                  }
+                ]
+              ]
+            ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Bullet" ],
+          "response": "-"
+        },
+        {
+          "text_range": {
+            "start": { "line": 34, "character": 4 },
+            "end": { "line": 34, "character": 20 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                },
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+                }
+              ],
+              "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) (Constr(Corelib.Init.Datatypes.nat,0,2) n)) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) (Constr(Corelib.Init.Datatypes.nat,0,2) n)) #2))"
+            }
+          ],
+          "goals_other": {
+            "stack": [ [ [], [] ] ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Tactic" ],
+          "response": "intros [x [|y]]."
+        },
+        {
+          "text_range": {
+            "start": { "line": 35, "character": 4 },
+            "end": { "line": 35, "character": 5 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                },
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+                },
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                }
+              ],
+              "of_type": "((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n  (Cst((_2.to_nat))\n   (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0) x\n    Constr(Corelib.Init.Datatypes.nat,0,1)))\n  (Constr(Corelib.Init.Datatypes.nat,0,2) n)) ->\n(Ind(Corelib.Init.Logic.eq,0)\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))\n (Cst((_2.of_nat)) (Constr(Corelib.Init.Datatypes.nat,0,2) n))\n (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0) x Constr(Corelib.Init.Datatypes.nat,0,1))))"
+            },
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                },
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+                },
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                }
+              ],
+              "of_type": "((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n  (Cst((_2.to_nat))\n   (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0) x\n    (Constr(Corelib.Init.Datatypes.nat,0,2) y)))\n  (Constr(Corelib.Init.Datatypes.nat,0,2) n)) ->\n(Ind(Corelib.Init.Logic.eq,0)\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))\n (Cst((_2.of_nat)) (Constr(Corelib.Init.Datatypes.nat,0,2) n))\n (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0) x\n  (Constr(Corelib.Init.Datatypes.nat,0,2) y))))"
+            }
+          ],
+          "goals_other": {
+            "stack": [ [ [], [] ] ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Bullet" ],
+          "response": "+"
+        },
+        {
+          "text_range": {
+            "start": { "line": 35, "character": 6 },
+            "end": { "line": 35, "character": 42 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                },
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+                },
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                }
+              ],
+              "of_type": "((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n  (Cst((_2.to_nat))\n   (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0) x\n    Constr(Corelib.Init.Datatypes.nat,0,1)))\n  (Constr(Corelib.Init.Datatypes.nat,0,2) n)) ->\n(Ind(Corelib.Init.Logic.eq,0)\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))\n (Cst((_2.of_nat)) (Constr(Corelib.Init.Datatypes.nat,0,2) n))\n (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0) x Constr(Corelib.Init.Datatypes.nat,0,1))))"
+            }
+          ],
+          "goals_other": {
+            "stack": [
+              [
+                [],
+                [
+                  {
+                    "of_type": "((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n  (Cst((_2.to_nat))\n   (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0) x\n    (Constr(Corelib.Init.Datatypes.nat,0,2) y)))\n  (Constr(Corelib.Init.Datatypes.nat,0,2) n)) ->\n(Ind(Corelib.Init.Logic.eq,0)\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))\n (Cst((_2.of_nat)) (Constr(Corelib.Init.Datatypes.nat,0,2) n))\n (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0) x\n  (Constr(Corelib.Init.Datatypes.nat,0,2) y))))",
+                    "hyps": [
+                      {
+                        "names": [ "p" ],
+                        "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                      },
+                      {
+                        "names": [ "n" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "IHn" ],
+                        "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+                      },
+                      {
+                        "names": [ "x" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "y" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      }
+                    ]
+                  }
+                ]
+              ],
+              [ [], [] ]
+            ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Tactic" ],
+          "response": "destruct x as [|x]; [discriminate|]."
+        },
+        {
+          "text_range": {
+            "start": { "line": 36, "character": 6 },
+            "end": { "line": 36, "character": 18 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                },
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+                },
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                }
+              ],
+              "of_type": "((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n  (Cst((_2.to_nat))\n   (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0)\n    (Constr(Corelib.Init.Datatypes.nat,0,2) x)\n    Constr(Corelib.Init.Datatypes.nat,0,1)))\n  (Constr(Corelib.Init.Datatypes.nat,0,2) n)) ->\n(Ind(Corelib.Init.Logic.eq,0)\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))\n (Cst((_2.of_nat)) (Constr(Corelib.Init.Datatypes.nat,0,2) n))\n (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0)\n  (Constr(Corelib.Init.Datatypes.nat,0,2) x)\n  Constr(Corelib.Init.Datatypes.nat,0,1))))"
+            }
+          ],
+          "goals_other": {
+            "stack": [
+              [
+                [],
+                [
+                  {
+                    "of_type": "((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n  (Cst((_2.to_nat))\n   (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0) x\n    (Constr(Corelib.Init.Datatypes.nat,0,2) y)))\n  (Constr(Corelib.Init.Datatypes.nat,0,2) n)) ->\n(Ind(Corelib.Init.Logic.eq,0)\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))\n (Cst((_2.of_nat)) (Constr(Corelib.Init.Datatypes.nat,0,2) n))\n (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0) x\n  (Constr(Corelib.Init.Datatypes.nat,0,2) y))))",
+                    "hyps": [
+                      {
+                        "names": [ "p" ],
+                        "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                      },
+                      {
+                        "names": [ "n" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "IHn" ],
+                        "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+                      },
+                      {
+                        "names": [ "x" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "y" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      }
+                    ]
+                  }
+                ]
+              ],
+              [ [], [] ]
+            ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Tactic" ],
+          "response": "intros [=H]."
+        },
+        {
+          "text_range": {
+            "start": { "line": 36, "character": 19 },
+            "end": { "line": 36, "character": 23 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                },
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+                },
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "H" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.add)) x\n  (Cst((Corelib.Init.Datatypes.nat_rec))\n   fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n    Ind(Corelib.Init.Datatypes.nat,0)\n   Constr(Corelib.Init.Datatypes.nat,0,1)\n   fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n    fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n     (Constr(Corelib.Init.Datatypes.nat,0,2)\n      (Cst((Corelib.Init.Nat.add)) #2 #1))\n   x))\n n)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0)\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))\n (Cst((_2.of_nat)) (Constr(Corelib.Init.Datatypes.nat,0,2) n))\n (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0)\n  (Constr(Corelib.Init.Datatypes.nat,0,2) x)\n  Constr(Corelib.Init.Datatypes.nat,0,1)))"
+            }
+          ],
+          "goals_other": {
+            "stack": [
+              [
+                [],
+                [
+                  {
+                    "of_type": "((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n  (Cst((_2.to_nat))\n   (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0) x\n    (Constr(Corelib.Init.Datatypes.nat,0,2) y)))\n  (Constr(Corelib.Init.Datatypes.nat,0,2) n)) ->\n(Ind(Corelib.Init.Logic.eq,0)\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))\n (Cst((_2.of_nat)) (Constr(Corelib.Init.Datatypes.nat,0,2) n))\n (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0) x\n  (Constr(Corelib.Init.Datatypes.nat,0,2) y))))",
+                    "hyps": [
+                      {
+                        "names": [ "p" ],
+                        "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                      },
+                      {
+                        "names": [ "n" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "IHn" ],
+                        "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+                      },
+                      {
+                        "names": [ "x" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "y" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      }
+                    ]
+                  }
+                ]
+              ],
+              [ [], [] ]
+            ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Tactic" ],
+          "response": "cbn."
+        },
+        {
+          "text_range": {
+            "start": { "line": 36, "character": 24 },
+            "end": { "line": 36, "character": 40 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                },
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+                },
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "H" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.add)) x\n  (Cst((Corelib.Init.Datatypes.nat_rec))\n   fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n    Ind(Corelib.Init.Datatypes.nat,0)\n   Constr(Corelib.Init.Datatypes.nat,0,1)\n   fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n    fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n     (Constr(Corelib.Init.Datatypes.nat,0,2)\n      (Cst((Corelib.Init.Nat.add)) #2 #1))\n   x))\n n)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0)\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))\n Case\n  (Cst((Corelib.Init.Datatypes.nat_rec))\n   fun _:Ind(Corelib.Init.Datatypes.nat,0) =>\n    (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n     Ind(Corelib.Init.Datatypes.nat,0))\n   (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0) Constr(Corelib.Init.Datatypes.nat,0,1)\n    Constr(Corelib.Init.Datatypes.nat,0,1))\n   fun n:Ind(Corelib.Init.Datatypes.nat,0) =>\n    fun pat:(Ind(Corelib.Init.Datatypes.prod,0)\n             Ind(Corelib.Init.Datatypes.nat,0)\n             Ind(Corelib.Init.Datatypes.nat,0)) =>\n     Case\n      #1\n     params\n      \n     Ind(Corelib.Init.Datatypes.nat,0)\n     Ind(Corelib.Init.Datatypes.nat,0)\n     return\n      x |-\n        (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n         Ind(Corelib.Init.Datatypes.nat,0))\n     with\n     x y |-\n       Case\n        #2\n       params\n        \n       return\n        x |-\n          (Ind(Corelib.Init.Datatypes.prod,0)\n           Ind(Corelib.Init.Datatypes.nat,0)\n           Ind(Corelib.Init.Datatypes.nat,0))\n       with\n       |-\n         (Constr(Corelib.Init.Datatypes.prod,0,1)\n          Ind(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0)\n          (Constr(Corelib.Init.Datatypes.nat,0,2) #1)\n          Constr(Corelib.Init.Datatypes.nat,0,1))\n       x |-\n         (Constr(Corelib.Init.Datatypes.prod,0,1)\n          Ind(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0)\n          #1 (Constr(Corelib.Init.Datatypes.nat,0,2) #2))\n       end\n     end\n   n)\n params\n  \n Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0)\n return\n  x |-\n    (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n     Ind(Corelib.Init.Datatypes.nat,0))\n with\n x y |-\n   Case\n    #2\n   params\n    \n   return\n    x |-\n      (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n       Ind(Corelib.Init.Datatypes.nat,0))\n   with\n   |-\n     (Constr(Corelib.Init.Datatypes.prod,0,1)\n      Ind(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0)\n      (Constr(Corelib.Init.Datatypes.nat,0,2) #1)\n      Constr(Corelib.Init.Datatypes.nat,0,1))\n   x |-\n     (Constr(Corelib.Init.Datatypes.prod,0,1)\n      Ind(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0) #1\n      (Constr(Corelib.Init.Datatypes.nat,0,2) #2))\n   end\n end\n (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0)\n  (Constr(Corelib.Init.Datatypes.nat,0,2) x)\n  Constr(Corelib.Init.Datatypes.nat,0,1)))"
+            }
+          ],
+          "goals_other": {
+            "stack": [
+              [
+                [],
+                [
+                  {
+                    "of_type": "((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n  (Cst((_2.to_nat))\n   (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0) x\n    (Constr(Corelib.Init.Datatypes.nat,0,2) y)))\n  (Constr(Corelib.Init.Datatypes.nat,0,2) n)) ->\n(Ind(Corelib.Init.Logic.eq,0)\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))\n (Cst((_2.of_nat)) (Constr(Corelib.Init.Datatypes.nat,0,2) n))\n (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0) x\n  (Constr(Corelib.Init.Datatypes.nat,0,2) y))))",
+                    "hyps": [
+                      {
+                        "names": [ "p" ],
+                        "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                      },
+                      {
+                        "names": [ "n" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "IHn" ],
+                        "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+                      },
+                      {
+                        "names": [ "x" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "y" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      }
+                    ]
+                  }
+                ]
+              ],
+              [ [], [] ]
+            ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Tactic" ],
+          "response": "fold (of_nat n)."
+        },
+        {
+          "text_range": {
+            "start": { "line": 37, "character": 6 },
+            "end": { "line": 37, "character": 43 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                },
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+                },
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "H" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.add)) x\n  (Cst((Corelib.Init.Datatypes.nat_rec))\n   fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n    Ind(Corelib.Init.Datatypes.nat,0)\n   Constr(Corelib.Init.Datatypes.nat,0,1)\n   fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n    fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n     (Constr(Corelib.Init.Datatypes.nat,0,2)\n      (Cst((Corelib.Init.Nat.add)) #2 #1))\n   x))\n n)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0)\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))\n Case\n  (Cst((_2.of_nat)) n)\n params\n  \n Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0)\n return\n  x |-\n    (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n     Ind(Corelib.Init.Datatypes.nat,0))\n with\n x y |-\n   Case\n    #2\n   params\n    \n   return\n    x |-\n      (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n       Ind(Corelib.Init.Datatypes.nat,0))\n   with\n   |-\n     (Constr(Corelib.Init.Datatypes.prod,0,1)\n      Ind(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0)\n      (Constr(Corelib.Init.Datatypes.nat,0,2) #1)\n      Constr(Corelib.Init.Datatypes.nat,0,1))\n   x |-\n     (Constr(Corelib.Init.Datatypes.prod,0,1)\n      Ind(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0) #1\n      (Constr(Corelib.Init.Datatypes.nat,0,2) #2))\n   end\n end\n (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0)\n  (Constr(Corelib.Init.Datatypes.nat,0,2) x)\n  Constr(Corelib.Init.Datatypes.nat,0,1)))"
+            }
+          ],
+          "goals_other": {
+            "stack": [
+              [
+                [],
+                [
+                  {
+                    "of_type": "((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n  (Cst((_2.to_nat))\n   (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0) x\n    (Constr(Corelib.Init.Datatypes.nat,0,2) y)))\n  (Constr(Corelib.Init.Datatypes.nat,0,2) n)) ->\n(Ind(Corelib.Init.Logic.eq,0)\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))\n (Cst((_2.of_nat)) (Constr(Corelib.Init.Datatypes.nat,0,2) n))\n (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0) x\n  (Constr(Corelib.Init.Datatypes.nat,0,2) y))))",
+                    "hyps": [
+                      {
+                        "names": [ "p" ],
+                        "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                      },
+                      {
+                        "names": [ "n" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "IHn" ],
+                        "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+                      },
+                      {
+                        "names": [ "x" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "y" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      }
+                    ]
+                  }
+                ]
+              ],
+              [ [], [] ]
+            ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Tactic" ],
+          "response": "rewrite (IHn (0, x)); [reflexivity|]."
+        },
+        {
+          "text_range": {
+            "start": { "line": 38, "character": 6 },
+            "end": { "line": 38, "character": 19 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                },
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+                },
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "H" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.add)) x\n  (Cst((Corelib.Init.Datatypes.nat_rec))\n   fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n    Ind(Corelib.Init.Datatypes.nat,0)\n   Constr(Corelib.Init.Datatypes.nat,0,1)\n   fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n    fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n     (Constr(Corelib.Init.Datatypes.nat,0,2)\n      (Cst((Corelib.Init.Nat.add)) #2 #1))\n   x))\n n)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0) Constr(Corelib.Init.Datatypes.nat,0,1)\n   x))\n n)"
+            }
+          ],
+          "goals_other": {
+            "stack": [
+              [
+                [],
+                [
+                  {
+                    "of_type": "((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n  (Cst((_2.to_nat))\n   (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0) x\n    (Constr(Corelib.Init.Datatypes.nat,0,2) y)))\n  (Constr(Corelib.Init.Datatypes.nat,0,2) n)) ->\n(Ind(Corelib.Init.Logic.eq,0)\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))\n (Cst((_2.of_nat)) (Constr(Corelib.Init.Datatypes.nat,0,2) n))\n (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0) x\n  (Constr(Corelib.Init.Datatypes.nat,0,2) y))))",
+                    "hyps": [
+                      {
+                        "names": [ "p" ],
+                        "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                      },
+                      {
+                        "names": [ "n" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "IHn" ],
+                        "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+                      },
+                      {
+                        "names": [ "x" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "y" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      }
+                    ]
+                  }
+                ]
+              ],
+              [ [], [] ]
+            ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Tactic" ],
+          "response": "rewrite <- H."
+        },
+        {
+          "text_range": {
+            "start": { "line": 38, "character": 20 },
+            "end": { "line": 38, "character": 24 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                },
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+                },
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "H" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.add)) x\n  (Cst((Corelib.Init.Datatypes.nat_rec))\n   fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n    Ind(Corelib.Init.Datatypes.nat,0)\n   Constr(Corelib.Init.Datatypes.nat,0,1)\n   fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n    fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n     (Constr(Corelib.Init.Datatypes.nat,0,2)\n      (Cst((Corelib.Init.Nat.add)) #2 #1))\n   x))\n n)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0) Constr(Corelib.Init.Datatypes.nat,0,1)\n   x))\n (Cst((Corelib.Init.Nat.add)) x\n  (Cst((Corelib.Init.Datatypes.nat_rec))\n   fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n    Ind(Corelib.Init.Datatypes.nat,0)\n   Constr(Corelib.Init.Datatypes.nat,0,1)\n   fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n    fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n     (Constr(Corelib.Init.Datatypes.nat,0,2)\n      (Cst((Corelib.Init.Nat.add)) #2 #1))\n   x)))"
+            }
+          ],
+          "goals_other": {
+            "stack": [
+              [
+                [],
+                [
+                  {
+                    "of_type": "((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n  (Cst((_2.to_nat))\n   (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0) x\n    (Constr(Corelib.Init.Datatypes.nat,0,2) y)))\n  (Constr(Corelib.Init.Datatypes.nat,0,2) n)) ->\n(Ind(Corelib.Init.Logic.eq,0)\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))\n (Cst((_2.of_nat)) (Constr(Corelib.Init.Datatypes.nat,0,2) n))\n (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0) x\n  (Constr(Corelib.Init.Datatypes.nat,0,2) y))))",
+                    "hyps": [
+                      {
+                        "names": [ "p" ],
+                        "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                      },
+                      {
+                        "names": [ "n" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "IHn" ],
+                        "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+                      },
+                      {
+                        "names": [ "x" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "y" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      }
+                    ]
+                  }
+                ]
+              ],
+              [ [], [] ]
+            ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Tactic" ],
+          "response": "cbn."
+        },
+        {
+          "text_range": {
+            "start": { "line": 38, "character": 25 },
+            "end": { "line": 38, "character": 58 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                },
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+                },
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "H" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.add)) x\n  (Cst((Corelib.Init.Datatypes.nat_rec))\n   fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n    Ind(Corelib.Init.Datatypes.nat,0)\n   Constr(Corelib.Init.Datatypes.nat,0,1)\n   fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n    fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n     (Constr(Corelib.Init.Datatypes.nat,0,2)\n      (Cst((Corelib.Init.Nat.add)) #2 #1))\n   x))\n n)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.add)) x\n  (Cst((Corelib.Init.Datatypes.nat_rec))\n   fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n    Ind(Corelib.Init.Datatypes.nat,0)\n   Constr(Corelib.Init.Datatypes.nat,0,1)\n   fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n    fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n     (Constr(Corelib.Init.Datatypes.nat,0,2)\n      (Cst((Corelib.Init.Nat.add)) #2 #1))\n   (Cst((Corelib.Init.Nat.add)) x Constr(Corelib.Init.Datatypes.nat,0,1))))\n (Cst((Corelib.Init.Nat.add)) x\n  (Cst((Corelib.Init.Datatypes.nat_rec))\n   fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n    Ind(Corelib.Init.Datatypes.nat,0)\n   Constr(Corelib.Init.Datatypes.nat,0,1)\n   fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n    fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n     (Constr(Corelib.Init.Datatypes.nat,0,2)\n      (Cst((Corelib.Init.Nat.add)) #2 #1))\n   x)))"
+            }
+          ],
+          "goals_other": {
+            "stack": [
+              [
+                [],
+                [
+                  {
+                    "of_type": "((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n  (Cst((_2.to_nat))\n   (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0) x\n    (Constr(Corelib.Init.Datatypes.nat,0,2) y)))\n  (Constr(Corelib.Init.Datatypes.nat,0,2) n)) ->\n(Ind(Corelib.Init.Logic.eq,0)\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))\n (Cst((_2.of_nat)) (Constr(Corelib.Init.Datatypes.nat,0,2) n))\n (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0) x\n  (Constr(Corelib.Init.Datatypes.nat,0,2) y))))",
+                    "hyps": [
+                      {
+                        "names": [ "p" ],
+                        "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                      },
+                      {
+                        "names": [ "n" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "IHn" ],
+                        "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+                      },
+                      {
+                        "names": [ "x" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "y" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      }
+                    ]
+                  }
+                ]
+              ],
+              [ [], [] ]
+            ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Tactic" ],
+          "response": "now rewrite PeanoNat.Nat.add_0_r."
+        },
+        {
+          "text_range": {
+            "start": { "line": 39, "character": 4 },
+            "end": { "line": 39, "character": 5 }
+          },
+          "goals": [],
+          "goals_other": {
+            "stack": [
+              [
+                [],
+                [
+                  {
+                    "of_type": "((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n  (Cst((_2.to_nat))\n   (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0) x\n    (Constr(Corelib.Init.Datatypes.nat,0,2) y)))\n  (Constr(Corelib.Init.Datatypes.nat,0,2) n)) ->\n(Ind(Corelib.Init.Logic.eq,0)\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))\n (Cst((_2.of_nat)) (Constr(Corelib.Init.Datatypes.nat,0,2) n))\n (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0) x\n  (Constr(Corelib.Init.Datatypes.nat,0,2) y))))",
+                    "hyps": [
+                      {
+                        "names": [ "p" ],
+                        "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                      },
+                      {
+                        "names": [ "n" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "IHn" ],
+                        "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+                      },
+                      {
+                        "names": [ "x" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "y" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      }
+                    ]
+                  }
+                ]
+              ],
+              [ [], [] ]
+            ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Bullet" ],
+          "response": "+"
+        },
+        {
+          "text_range": {
+            "start": { "line": 39, "character": 6 },
+            "end": { "line": 39, "character": 18 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                },
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+                },
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                }
+              ],
+              "of_type": "((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n  (Cst((_2.to_nat))\n   (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0) x\n    (Constr(Corelib.Init.Datatypes.nat,0,2) y)))\n  (Constr(Corelib.Init.Datatypes.nat,0,2) n)) ->\n(Ind(Corelib.Init.Logic.eq,0)\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))\n (Cst((_2.of_nat)) (Constr(Corelib.Init.Datatypes.nat,0,2) n))\n (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0) x\n  (Constr(Corelib.Init.Datatypes.nat,0,2) y))))"
+            }
+          ],
+          "goals_other": {
+            "stack": [ [ [], [] ], [ [], [] ] ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Tactic" ],
+          "response": "intros [=H]."
+        },
+        {
+          "text_range": {
+            "start": { "line": 39, "character": 19 },
+            "end": { "line": 39, "character": 23 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                },
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+                },
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "H" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.add)) y\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) y x)\n    (Cst((Corelib.Init.Datatypes.nat_rec))\n     fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n      Ind(Corelib.Init.Datatypes.nat,0)\n     Constr(Corelib.Init.Datatypes.nat,0,1)\n     fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n      fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n       (Constr(Corelib.Init.Datatypes.nat,0,2)\n        (Cst((Corelib.Init.Nat.add)) #2 #1))\n     (Cst((Corelib.Init.Nat.add)) y x)))))\n n)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0)\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))\n (Cst((_2.of_nat)) (Constr(Corelib.Init.Datatypes.nat,0,2) n))\n (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0) x\n  (Constr(Corelib.Init.Datatypes.nat,0,2) y)))"
+            }
+          ],
+          "goals_other": {
+            "stack": [ [ [], [] ], [ [], [] ] ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Tactic" ],
+          "response": "cbn."
+        },
+        {
+          "text_range": {
+            "start": { "line": 39, "character": 24 },
+            "end": { "line": 39, "character": 40 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                },
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+                },
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "H" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.add)) y\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) y x)\n    (Cst((Corelib.Init.Datatypes.nat_rec))\n     fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n      Ind(Corelib.Init.Datatypes.nat,0)\n     Constr(Corelib.Init.Datatypes.nat,0,1)\n     fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n      fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n       (Constr(Corelib.Init.Datatypes.nat,0,2)\n        (Cst((Corelib.Init.Nat.add)) #2 #1))\n     (Cst((Corelib.Init.Nat.add)) y x)))))\n n)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0)\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))\n Case\n  (Cst((Corelib.Init.Datatypes.nat_rec))\n   fun _:Ind(Corelib.Init.Datatypes.nat,0) =>\n    (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n     Ind(Corelib.Init.Datatypes.nat,0))\n   (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0) Constr(Corelib.Init.Datatypes.nat,0,1)\n    Constr(Corelib.Init.Datatypes.nat,0,1))\n   fun n:Ind(Corelib.Init.Datatypes.nat,0) =>\n    fun pat:(Ind(Corelib.Init.Datatypes.prod,0)\n             Ind(Corelib.Init.Datatypes.nat,0)\n             Ind(Corelib.Init.Datatypes.nat,0)) =>\n     Case\n      #1\n     params\n      \n     Ind(Corelib.Init.Datatypes.nat,0)\n     Ind(Corelib.Init.Datatypes.nat,0)\n     return\n      x |-\n        (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n         Ind(Corelib.Init.Datatypes.nat,0))\n     with\n     x y |-\n       Case\n        #2\n       params\n        \n       return\n        x |-\n          (Ind(Corelib.Init.Datatypes.prod,0)\n           Ind(Corelib.Init.Datatypes.nat,0)\n           Ind(Corelib.Init.Datatypes.nat,0))\n       with\n       |-\n         (Constr(Corelib.Init.Datatypes.prod,0,1)\n          Ind(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0)\n          (Constr(Corelib.Init.Datatypes.nat,0,2) #1)\n          Constr(Corelib.Init.Datatypes.nat,0,1))\n       x |-\n         (Constr(Corelib.Init.Datatypes.prod,0,1)\n          Ind(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0)\n          #1 (Constr(Corelib.Init.Datatypes.nat,0,2) #2))\n       end\n     end\n   n)\n params\n  \n Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0)\n return\n  x |-\n    (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n     Ind(Corelib.Init.Datatypes.nat,0))\n with\n x y |-\n   Case\n    #2\n   params\n    \n   return\n    x |-\n      (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n       Ind(Corelib.Init.Datatypes.nat,0))\n   with\n   |-\n     (Constr(Corelib.Init.Datatypes.prod,0,1)\n      Ind(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0)\n      (Constr(Corelib.Init.Datatypes.nat,0,2) #1)\n      Constr(Corelib.Init.Datatypes.nat,0,1))\n   x |-\n     (Constr(Corelib.Init.Datatypes.prod,0,1)\n      Ind(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0) #1\n      (Constr(Corelib.Init.Datatypes.nat,0,2) #2))\n   end\n end\n (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0) x\n  (Constr(Corelib.Init.Datatypes.nat,0,2) y)))"
+            }
+          ],
+          "goals_other": {
+            "stack": [ [ [], [] ], [ [], [] ] ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Tactic" ],
+          "response": "fold (of_nat n)."
+        },
+        {
+          "text_range": {
+            "start": { "line": 40, "character": 6 },
+            "end": { "line": 40, "character": 45 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                },
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+                },
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "H" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.add)) y\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) y x)\n    (Cst((Corelib.Init.Datatypes.nat_rec))\n     fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n      Ind(Corelib.Init.Datatypes.nat,0)\n     Constr(Corelib.Init.Datatypes.nat,0,1)\n     fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n      fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n       (Constr(Corelib.Init.Datatypes.nat,0,2)\n        (Cst((Corelib.Init.Nat.add)) #2 #1))\n     (Cst((Corelib.Init.Nat.add)) y x)))))\n n)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0)\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))\n Case\n  (Cst((_2.of_nat)) n)\n params\n  \n Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0)\n return\n  x |-\n    (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n     Ind(Corelib.Init.Datatypes.nat,0))\n with\n x y |-\n   Case\n    #2\n   params\n    \n   return\n    x |-\n      (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n       Ind(Corelib.Init.Datatypes.nat,0))\n   with\n   |-\n     (Constr(Corelib.Init.Datatypes.prod,0,1)\n      Ind(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0)\n      (Constr(Corelib.Init.Datatypes.nat,0,2) #1)\n      Constr(Corelib.Init.Datatypes.nat,0,1))\n   x |-\n     (Constr(Corelib.Init.Datatypes.prod,0,1)\n      Ind(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0) #1\n      (Constr(Corelib.Init.Datatypes.nat,0,2) #2))\n   end\n end\n (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0) x\n  (Constr(Corelib.Init.Datatypes.nat,0,2) y)))"
+            }
+          ],
+          "goals_other": {
+            "stack": [ [ [], [] ], [ [], [] ] ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Tactic" ],
+          "response": "rewrite (IHn (S x, y)); [reflexivity|]."
+        },
+        {
+          "text_range": {
+            "start": { "line": 41, "character": 6 },
+            "end": { "line": 41, "character": 19 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                },
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+                },
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "H" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.add)) y\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) y x)\n    (Cst((Corelib.Init.Datatypes.nat_rec))\n     fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n      Ind(Corelib.Init.Datatypes.nat,0)\n     Constr(Corelib.Init.Datatypes.nat,0,1)\n     fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n      fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n       (Constr(Corelib.Init.Datatypes.nat,0,2)\n        (Cst((Corelib.Init.Nat.add)) #2 #1))\n     (Cst((Corelib.Init.Nat.add)) y x)))))\n n)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0)\n   (Constr(Corelib.Init.Datatypes.nat,0,2) x) y))\n n)"
+            }
+          ],
+          "goals_other": {
+            "stack": [ [ [], [] ], [ [], [] ] ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Tactic" ],
+          "response": "rewrite <- H."
+        },
+        {
+          "text_range": {
+            "start": { "line": 41, "character": 20 },
+            "end": { "line": 41, "character": 24 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                },
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+                },
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "H" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.add)) y\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) y x)\n    (Cst((Corelib.Init.Datatypes.nat_rec))\n     fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n      Ind(Corelib.Init.Datatypes.nat,0)\n     Constr(Corelib.Init.Datatypes.nat,0,1)\n     fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n      fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n       (Constr(Corelib.Init.Datatypes.nat,0,2)\n        (Cst((Corelib.Init.Nat.add)) #2 #1))\n     (Cst((Corelib.Init.Nat.add)) y x)))))\n n)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0)\n   (Constr(Corelib.Init.Datatypes.nat,0,2) x) y))\n (Cst((Corelib.Init.Nat.add)) y\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) y x)\n    (Cst((Corelib.Init.Datatypes.nat_rec))\n     fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n      Ind(Corelib.Init.Datatypes.nat,0)\n     Constr(Corelib.Init.Datatypes.nat,0,1)\n     fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n      fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n       (Constr(Corelib.Init.Datatypes.nat,0,2)\n        (Cst((Corelib.Init.Nat.add)) #2 #1))\n     (Cst((Corelib.Init.Nat.add)) y x))))))"
+            }
+          ],
+          "goals_other": {
+            "stack": [ [ [], [] ], [ [], [] ] ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Tactic" ],
+          "response": "cbn."
+        },
+        {
+          "text_range": {
+            "start": { "line": 41, "character": 25 },
+            "end": { "line": 41, "character": 52 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                },
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat)) #1) n) ->\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) #2))"
+                },
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "H" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.add)) y\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) y x)\n    (Cst((Corelib.Init.Datatypes.nat_rec))\n     fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n      Ind(Corelib.Init.Datatypes.nat,0)\n     Constr(Corelib.Init.Datatypes.nat,0,1)\n     fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n      fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n       (Constr(Corelib.Init.Datatypes.nat,0,2)\n        (Cst((Corelib.Init.Nat.add)) #2 #1))\n     (Cst((Corelib.Init.Nat.add)) y x)))))\n n)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.add)) y\n  (Cst((Corelib.Init.Datatypes.nat_rec))\n   fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n    Ind(Corelib.Init.Datatypes.nat,0)\n   Constr(Corelib.Init.Datatypes.nat,0,1)\n   fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n    fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n     (Constr(Corelib.Init.Datatypes.nat,0,2)\n      (Cst((Corelib.Init.Nat.add)) #2 #1))\n   (Cst((Corelib.Init.Nat.add)) y (Constr(Corelib.Init.Datatypes.nat,0,2) x))))\n (Cst((Corelib.Init.Nat.add)) y\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) y x)\n    (Cst((Corelib.Init.Datatypes.nat_rec))\n     fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n      Ind(Corelib.Init.Datatypes.nat,0)\n     Constr(Corelib.Init.Datatypes.nat,0,1)\n     fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n      fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n       (Constr(Corelib.Init.Datatypes.nat,0,2)\n        (Cst((Corelib.Init.Nat.add)) #2 #1))\n     (Cst((Corelib.Init.Nat.add)) y x))))))"
+            }
+          ],
+          "goals_other": {
+            "stack": [ [ [], [] ], [ [], [] ] ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Tactic" ],
+          "response": "now rewrite Nat.add_succ_r."
+        },
+        {
+          "text_range": {
+            "start": { "line": 42, "character": 0 },
+            "end": { "line": 42, "character": 4 }
+          },
+          "goals": [],
+          "goals_other": {
+            "stack": [ [ [], [] ], [ [], [] ] ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Proof_end" ],
+          "response": "Qed."
+        }
+      ]
+    },
+    {
+      "name": "to_nat_inj",
+      "consts": [
+        {
+          "name": "cancel_of_to",
+          "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) (Cst((_2.to_nat)) #1)) #1)"
+        },
+        {
+          "name": "of_nat",
+          "of_type": "forall n:Ind(Corelib.Init.Datatypes.nat,0),\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))"
+        },
+        {
+          "name": "to_nat",
+          "of_type": "forall pat:(Ind(Corelib.Init.Datatypes.prod,0)\n            Ind(Corelib.Init.Datatypes.nat,0)\n            Ind(Corelib.Init.Datatypes.nat,0)),\n Ind(Corelib.Init.Datatypes.nat,0)"
+        }
+      ],
+      "responses": [
+        {
+          "text_range": {
+            "start": { "line": 47, "character": 0 },
+            "end": { "line": 47, "character": 6 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                },
+                {
+                  "names": [ "q" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                }
+              ],
+              "of_type": "((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n  (Cst((_2.to_nat)) p) (Cst((_2.to_nat)) q)) ->\n(Ind(Corelib.Init.Logic.eq,0)\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))\n p q))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Proof_start" ],
+          "response": "Proof."
+        },
+        {
+          "text_range": {
+            "start": { "line": 48, "character": 2 },
+            "end": { "line": 48, "character": 29 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                },
+                {
+                  "names": [ "q" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                }
+              ],
+              "of_type": "((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n  (Cst((_2.to_nat)) p) (Cst((_2.to_nat)) q)) ->\n(Ind(Corelib.Init.Logic.eq,0)\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))\n p q))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "intros H %(f_equal of_nat)."
+        },
+        {
+          "text_range": {
+            "start": { "line": 48, "character": 30 },
+            "end": { "line": 48, "character": 61 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                },
+                {
+                  "names": [ "q" ],
+                  "of_type": "(Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n Ind(Corelib.Init.Datatypes.nat,0))"
+                },
+                {
+                  "names": [ "H" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0)\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))\n (Cst((_2.of_nat)) (Cst((_2.to_nat)) p))\n (Cst((_2.of_nat)) (Cst((_2.to_nat)) q)))"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0)\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))\n p q)"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "now rewrite ?cancel_of_to in H."
+        },
+        {
+          "text_range": {
+            "start": { "line": 49, "character": 0 },
+            "end": { "line": 49, "character": 4 }
+          },
+          "goals": [],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Proof_end" ],
+          "response": "Qed."
+        }
+      ]
+    },
+    {
+      "name": "cancel_to_of",
+      "consts": [
+        {
+          "name": "to_nat_inj",
+          "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n forall q:(Ind(Corelib.Init.Datatypes.prod,0)\n           Ind(Corelib.Init.Datatypes.nat,0)\n           Ind(Corelib.Init.Datatypes.nat,0)),\n  ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n    (Cst((_2.to_nat)) #2) (Cst((_2.to_nat)) #1)) ->\n  (Ind(Corelib.Init.Logic.eq,0)\n   (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0))\n   #3 #2))"
+        },
+        {
+          "name": "cancel_of_to",
+          "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) (Cst((_2.to_nat)) #1)) #1)"
+        },
+        {
+          "name": "of_nat",
+          "of_type": "forall n:Ind(Corelib.Init.Datatypes.nat,0),\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))"
+        },
+        {
+          "name": "to_nat",
+          "of_type": "forall pat:(Ind(Corelib.Init.Datatypes.prod,0)\n            Ind(Corelib.Init.Datatypes.nat,0)\n            Ind(Corelib.Init.Datatypes.nat,0)),\n Ind(Corelib.Init.Datatypes.nat,0)"
+        }
+      ],
+      "responses": [
+        {
+          "text_range": {
+            "start": { "line": 54, "character": 0 },
+            "end": { "line": 54, "character": 6 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat)) (Cst((_2.of_nat)) n)) n)"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Proof_start" ],
+          "response": "Proof."
+        },
+        {
+          "text_range": {
+            "start": { "line": 55, "character": 2 },
+            "end": { "line": 55, "character": 42 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat)) (Cst((_2.of_nat)) n)) n)"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "induction n as [|n IHn]; [reflexivity|]."
+        },
+        {
+          "text_range": {
+            "start": { "line": 56, "character": 2 },
+            "end": { "line": 56, "character": 6 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat)) (Cst((_2.of_nat)) n)) n)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  (Cst((_2.of_nat)) (Constr(Corelib.Init.Datatypes.nat,0,2) n)))\n (Constr(Corelib.Init.Datatypes.nat,0,2) n))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "cbn."
+        },
+        {
+          "text_range": {
+            "start": { "line": 56, "character": 7 },
+            "end": { "line": 56, "character": 23 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat)) (Cst((_2.of_nat)) n)) n)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  Case\n   (Cst((Corelib.Init.Datatypes.nat_rec))\n    fun _:Ind(Corelib.Init.Datatypes.nat,0) =>\n     (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n      Ind(Corelib.Init.Datatypes.nat,0))\n    (Constr(Corelib.Init.Datatypes.prod,0,1)\n     Ind(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0)\n     Constr(Corelib.Init.Datatypes.nat,0,1)\n     Constr(Corelib.Init.Datatypes.nat,0,1))\n    fun n:Ind(Corelib.Init.Datatypes.nat,0) =>\n     fun pat:(Ind(Corelib.Init.Datatypes.prod,0)\n              Ind(Corelib.Init.Datatypes.nat,0)\n              Ind(Corelib.Init.Datatypes.nat,0)) =>\n      Case\n       #1\n      params\n       \n      Ind(Corelib.Init.Datatypes.nat,0)\n      Ind(Corelib.Init.Datatypes.nat,0)\n      return\n       x |-\n         (Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0))\n      with\n      x y |-\n        Case\n         #2\n        params\n         \n        return\n         x |-\n           (Ind(Corelib.Init.Datatypes.prod,0)\n            Ind(Corelib.Init.Datatypes.nat,0)\n            Ind(Corelib.Init.Datatypes.nat,0))\n        with\n        |-\n          (Constr(Corelib.Init.Datatypes.prod,0,1)\n           Ind(Corelib.Init.Datatypes.nat,0)\n           Ind(Corelib.Init.Datatypes.nat,0)\n           (Constr(Corelib.Init.Datatypes.nat,0,2) #1)\n           Constr(Corelib.Init.Datatypes.nat,0,1))\n        x |-\n          (Constr(Corelib.Init.Datatypes.prod,0,1)\n           Ind(Corelib.Init.Datatypes.nat,0)\n           Ind(Corelib.Init.Datatypes.nat,0) #1\n           (Constr(Corelib.Init.Datatypes.nat,0,2) #2))\n        end\n      end\n    n)\n  params\n   \n  Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0)\n  return\n   x |-\n     (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n      Ind(Corelib.Init.Datatypes.nat,0))\n  with\n  x y |-\n    Case\n     #2\n    params\n     \n    return\n     x |-\n       (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n        Ind(Corelib.Init.Datatypes.nat,0))\n    with\n    |-\n      (Constr(Corelib.Init.Datatypes.prod,0,1)\n       Ind(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0)\n       (Constr(Corelib.Init.Datatypes.nat,0,2) #1)\n       Constr(Corelib.Init.Datatypes.nat,0,1))\n    x |-\n      (Constr(Corelib.Init.Datatypes.prod,0,1)\n       Ind(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0) #1\n       (Constr(Corelib.Init.Datatypes.nat,0,2) #2))\n    end\n  end)\n (Constr(Corelib.Init.Datatypes.nat,0,2) n))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "fold (of_nat n)."
+        },
+        {
+          "text_range": {
+            "start": { "line": 56, "character": 24 },
+            "end": { "line": 56, "character": 56 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat)) (Cst((_2.of_nat)) n)) n)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  Case\n   (Cst((_2.of_nat)) n)\n  params\n   \n  Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0)\n  return\n   x |-\n     (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n      Ind(Corelib.Init.Datatypes.nat,0))\n  with\n  x y |-\n    Case\n     #2\n    params\n     \n    return\n     x |-\n       (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n        Ind(Corelib.Init.Datatypes.nat,0))\n    with\n    |-\n      (Constr(Corelib.Init.Datatypes.prod,0,1)\n       Ind(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0)\n       (Constr(Corelib.Init.Datatypes.nat,0,2) #1)\n       Constr(Corelib.Init.Datatypes.nat,0,1))\n    x |-\n      (Constr(Corelib.Init.Datatypes.prod,0,1)\n       Ind(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0) #1\n       (Constr(Corelib.Init.Datatypes.nat,0,2) #2))\n    end\n  end)\n (Constr(Corelib.Init.Datatypes.nat,0,2) n))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "destruct (of_nat n) as [[|x] y]."
+        },
+        {
+          "text_range": {
+            "start": { "line": 57, "character": 2 },
+            "end": { "line": 57, "character": 3 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0) Constr(Corelib.Init.Datatypes.nat,0,1)\n   y))\n n)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0)\n   (Constr(Corelib.Init.Datatypes.nat,0,2) y)\n   Constr(Corelib.Init.Datatypes.nat,0,1)))\n (Constr(Corelib.Init.Datatypes.nat,0,2) n))"
+            },
+            {
+              "hyps": [
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0)\n   (Constr(Corelib.Init.Datatypes.nat,0,2) x) y))\n n)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0) x\n   (Constr(Corelib.Init.Datatypes.nat,0,2) y)))\n (Constr(Corelib.Init.Datatypes.nat,0,2) n))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Bullet" ],
+          "response": "-"
+        },
+        {
+          "text_range": {
+            "start": { "line": 57, "character": 4 },
+            "end": { "line": 57, "character": 19 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0) Constr(Corelib.Init.Datatypes.nat,0,1)\n   y))\n n)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0)\n   (Constr(Corelib.Init.Datatypes.nat,0,2) y)\n   Constr(Corelib.Init.Datatypes.nat,0,1)))\n (Constr(Corelib.Init.Datatypes.nat,0,2) n))"
+            }
+          ],
+          "goals_other": {
+            "stack": [
+              [
+                [],
+                [
+                  {
+                    "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0) x\n   (Constr(Corelib.Init.Datatypes.nat,0,2) y)))\n (Constr(Corelib.Init.Datatypes.nat,0,2) n))",
+                    "hyps": [
+                      {
+                        "names": [ "n" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "x" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "y" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "IHn" ],
+                        "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0)\n   (Constr(Corelib.Init.Datatypes.nat,0,2) x) y))\n n)"
+                      }
+                    ]
+                  }
+                ]
+              ]
+            ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Tactic" ],
+          "response": "rewrite <- IHn."
+        },
+        {
+          "text_range": {
+            "start": { "line": 57, "character": 20 },
+            "end": { "line": 57, "character": 24 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0) Constr(Corelib.Init.Datatypes.nat,0,1)\n   y))\n n)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0)\n   (Constr(Corelib.Init.Datatypes.nat,0,2) y)\n   Constr(Corelib.Init.Datatypes.nat,0,1)))\n (Constr(Corelib.Init.Datatypes.nat,0,2)\n  (Cst((_2.to_nat))\n   (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0) Constr(Corelib.Init.Datatypes.nat,0,1)\n    y))))"
+            }
+          ],
+          "goals_other": {
+            "stack": [
+              [
+                [],
+                [
+                  {
+                    "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0) x\n   (Constr(Corelib.Init.Datatypes.nat,0,2) y)))\n (Constr(Corelib.Init.Datatypes.nat,0,2) n))",
+                    "hyps": [
+                      {
+                        "names": [ "n" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "x" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "y" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "IHn" ],
+                        "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0)\n   (Constr(Corelib.Init.Datatypes.nat,0,2) x) y))\n n)"
+                      }
+                    ]
+                  }
+                ]
+              ]
+            ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Tactic" ],
+          "response": "cbn."
+        },
+        {
+          "text_range": {
+            "start": { "line": 57, "character": 25 },
+            "end": { "line": 57, "character": 58 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0) Constr(Corelib.Init.Datatypes.nat,0,1)\n   y))\n n)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Constr(Corelib.Init.Datatypes.nat,0,2)\n  (Cst((Corelib.Init.Nat.add)) y\n   (Cst((Corelib.Init.Datatypes.nat_rec))\n    fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n     Ind(Corelib.Init.Datatypes.nat,0)\n    Constr(Corelib.Init.Datatypes.nat,0,1)\n    fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n     fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n      (Constr(Corelib.Init.Datatypes.nat,0,2)\n       (Cst((Corelib.Init.Nat.add)) #2 #1))\n    y)))\n (Constr(Corelib.Init.Datatypes.nat,0,2)\n  (Cst((Corelib.Init.Nat.add)) y\n   (Cst((Corelib.Init.Datatypes.nat_rec))\n    fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n     Ind(Corelib.Init.Datatypes.nat,0)\n    Constr(Corelib.Init.Datatypes.nat,0,1)\n    fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n     fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n      (Constr(Corelib.Init.Datatypes.nat,0,2)\n       (Cst((Corelib.Init.Nat.add)) #2 #1))\n    (Cst((Corelib.Init.Nat.add)) y Constr(Corelib.Init.Datatypes.nat,0,1))))))"
+            }
+          ],
+          "goals_other": {
+            "stack": [
+              [
+                [],
+                [
+                  {
+                    "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0) x\n   (Constr(Corelib.Init.Datatypes.nat,0,2) y)))\n (Constr(Corelib.Init.Datatypes.nat,0,2) n))",
+                    "hyps": [
+                      {
+                        "names": [ "n" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "x" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "y" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "IHn" ],
+                        "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0)\n   (Constr(Corelib.Init.Datatypes.nat,0,2) x) y))\n n)"
+                      }
+                    ]
+                  }
+                ]
+              ]
+            ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Tactic" ],
+          "response": "now rewrite PeanoNat.Nat.add_0_r."
+        },
+        {
+          "text_range": {
+            "start": { "line": 58, "character": 2 },
+            "end": { "line": 58, "character": 3 }
+          },
+          "goals": [],
+          "goals_other": {
+            "stack": [
+              [
+                [],
+                [
+                  {
+                    "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0) x\n   (Constr(Corelib.Init.Datatypes.nat,0,2) y)))\n (Constr(Corelib.Init.Datatypes.nat,0,2) n))",
+                    "hyps": [
+                      {
+                        "names": [ "n" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "x" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "y" ],
+                        "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                      },
+                      {
+                        "names": [ "IHn" ],
+                        "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0)\n   (Constr(Corelib.Init.Datatypes.nat,0,2) x) y))\n n)"
+                      }
+                    ]
+                  }
+                ]
+              ]
+            ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Bullet" ],
+          "response": "-"
+        },
+        {
+          "text_range": {
+            "start": { "line": 58, "character": 4 },
+            "end": { "line": 58, "character": 19 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0)\n   (Constr(Corelib.Init.Datatypes.nat,0,2) x) y))\n n)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0) x\n   (Constr(Corelib.Init.Datatypes.nat,0,2) y)))\n (Constr(Corelib.Init.Datatypes.nat,0,2) n))"
+            }
+          ],
+          "goals_other": {
+            "stack": [ [ [], [] ] ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Tactic" ],
+          "response": "rewrite <- IHn."
+        },
+        {
+          "text_range": {
+            "start": { "line": 58, "character": 20 },
+            "end": { "line": 58, "character": 24 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0)\n   (Constr(Corelib.Init.Datatypes.nat,0,2) x) y))\n n)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0) x\n   (Constr(Corelib.Init.Datatypes.nat,0,2) y)))\n (Constr(Corelib.Init.Datatypes.nat,0,2)\n  (Cst((_2.to_nat))\n   (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0)\n    (Constr(Corelib.Init.Datatypes.nat,0,2) x) y))))"
+            }
+          ],
+          "goals_other": {
+            "stack": [ [ [], [] ] ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Tactic" ],
+          "response": "cbn."
+        },
+        {
+          "text_range": {
+            "start": { "line": 58, "character": 25 },
+            "end": { "line": 58, "character": 58 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0)\n   (Constr(Corelib.Init.Datatypes.nat,0,2) x) y))\n n)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Constr(Corelib.Init.Datatypes.nat,0,2)\n  (Cst((Corelib.Init.Nat.add)) y\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) y x)\n     (Cst((Corelib.Init.Datatypes.nat_rec))\n      fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n       Ind(Corelib.Init.Datatypes.nat,0)\n      Constr(Corelib.Init.Datatypes.nat,0,1)\n      fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n       fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n        (Constr(Corelib.Init.Datatypes.nat,0,2)\n         (Cst((Corelib.Init.Nat.add)) #2 #1))\n      (Cst((Corelib.Init.Nat.add)) y x))))))\n (Constr(Corelib.Init.Datatypes.nat,0,2)\n  (Cst((Corelib.Init.Nat.add)) y\n   (Cst((Corelib.Init.Datatypes.nat_rec))\n    fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n     Ind(Corelib.Init.Datatypes.nat,0)\n    Constr(Corelib.Init.Datatypes.nat,0,1)\n    fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n     fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n      (Constr(Corelib.Init.Datatypes.nat,0,2)\n       (Cst((Corelib.Init.Nat.add)) #2 #1))\n    (Cst((Corelib.Init.Nat.add)) y\n     (Constr(Corelib.Init.Datatypes.nat,0,2) x))))))"
+            }
+          ],
+          "goals_other": {
+            "stack": [ [ [], [] ] ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Tactic" ],
+          "response": "now rewrite (Nat.add_succ_r y x)."
+        },
+        {
+          "text_range": {
+            "start": { "line": 59, "character": 0 },
+            "end": { "line": 59, "character": 4 }
+          },
+          "goals": [],
+          "goals_other": {
+            "stack": [ [ [], [] ] ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Proof_end" ],
+          "response": "Qed."
+        }
+      ]
+    },
+    {
+      "name": "of_nat_inj",
+      "consts": [
+        {
+          "name": "cancel_to_of",
+          "of_type": "forall n:Ind(Corelib.Init.Datatypes.nat,0),\n (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n  (Cst((_2.to_nat)) (Cst((_2.of_nat)) #1)) #1)"
+        },
+        {
+          "name": "to_nat_inj",
+          "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n forall q:(Ind(Corelib.Init.Datatypes.prod,0)\n           Ind(Corelib.Init.Datatypes.nat,0)\n           Ind(Corelib.Init.Datatypes.nat,0)),\n  ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n    (Cst((_2.to_nat)) #2) (Cst((_2.to_nat)) #1)) ->\n  (Ind(Corelib.Init.Logic.eq,0)\n   (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0))\n   #3 #2))"
+        },
+        {
+          "name": "cancel_of_to",
+          "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) (Cst((_2.to_nat)) #1)) #1)"
+        },
+        {
+          "name": "of_nat",
+          "of_type": "forall n:Ind(Corelib.Init.Datatypes.nat,0),\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))"
+        },
+        {
+          "name": "to_nat",
+          "of_type": "forall pat:(Ind(Corelib.Init.Datatypes.prod,0)\n            Ind(Corelib.Init.Datatypes.nat,0)\n            Ind(Corelib.Init.Datatypes.nat,0)),\n Ind(Corelib.Init.Datatypes.nat,0)"
+        }
+      ],
+      "responses": [
+        {
+          "text_range": {
+            "start": { "line": 64, "character": 0 },
+            "end": { "line": 64, "character": 6 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "m" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                }
+              ],
+              "of_type": "((Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) (Cst((_2.of_nat)) m)) ->\n(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0) n m))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Proof_start" ],
+          "response": "Proof."
+        },
+        {
+          "text_range": {
+            "start": { "line": 65, "character": 2 },
+            "end": { "line": 65, "character": 29 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "m" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                }
+              ],
+              "of_type": "((Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) n) (Cst((_2.of_nat)) m)) ->\n(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0) n m))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "intros H %(f_equal to_nat)."
+        },
+        {
+          "text_range": {
+            "start": { "line": 65, "character": 30 },
+            "end": { "line": 65, "character": 61 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "m" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "H" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat)) (Cst((_2.of_nat)) n))\n (Cst((_2.to_nat)) (Cst((_2.of_nat)) m)))"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0) n m)"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "now rewrite ?cancel_to_of in H."
+        },
+        {
+          "text_range": {
+            "start": { "line": 66, "character": 0 },
+            "end": { "line": 66, "character": 4 }
+          },
+          "goals": [],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Proof_end" ],
+          "response": "Qed."
+        }
+      ]
+    },
+    {
+      "name": "to_nat_spec",
+      "consts": [
+        {
+          "name": "of_nat_inj",
+          "of_type": "forall n:Ind(Corelib.Init.Datatypes.nat,0),\n forall m:Ind(Corelib.Init.Datatypes.nat,0),\n  ((Ind(Corelib.Init.Logic.eq,0)\n    (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n     Ind(Corelib.Init.Datatypes.nat,0))\n    (Cst((_2.of_nat)) #2) (Cst((_2.of_nat)) #1)) ->\n  (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0) #3 #2))"
+        },
+        {
+          "name": "cancel_to_of",
+          "of_type": "forall n:Ind(Corelib.Init.Datatypes.nat,0),\n (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n  (Cst((_2.to_nat)) (Cst((_2.of_nat)) #1)) #1)"
+        },
+        {
+          "name": "to_nat_inj",
+          "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n forall q:(Ind(Corelib.Init.Datatypes.prod,0)\n           Ind(Corelib.Init.Datatypes.nat,0)\n           Ind(Corelib.Init.Datatypes.nat,0)),\n  ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n    (Cst((_2.to_nat)) #2) (Cst((_2.to_nat)) #1)) ->\n  (Ind(Corelib.Init.Logic.eq,0)\n   (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0))\n   #3 #2))"
+        },
+        {
+          "name": "cancel_of_to",
+          "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) (Cst((_2.to_nat)) #1)) #1)"
+        },
+        {
+          "name": "of_nat",
+          "of_type": "forall n:Ind(Corelib.Init.Datatypes.nat,0),\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))"
+        },
+        {
+          "name": "to_nat",
+          "of_type": "forall pat:(Ind(Corelib.Init.Datatypes.prod,0)\n            Ind(Corelib.Init.Datatypes.nat,0)\n            Ind(Corelib.Init.Datatypes.nat,0)),\n Ind(Corelib.Init.Datatypes.nat,0)"
+        }
+      ],
+      "responses": [
+        {
+          "text_range": {
+            "start": { "line": 72, "character": 0 },
+            "end": { "line": 72, "character": 6 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.mul))\n  (Cst((_2.to_nat))\n   (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0) x y))\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1))))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Corelib.Init.Nat.mul)) y\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     Constr(Corelib.Init.Datatypes.nat,0,1))))\n  (Cst((Corelib.Init.Nat.mul)) (Cst((Corelib.Init.Nat.add)) y x)\n   (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Nat.add)) y x)))))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Proof_start" ],
+          "response": "Proof."
+        },
+        {
+          "text_range": {
+            "start": { "line": 73, "character": 2 },
+            "end": { "line": 73, "character": 71 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.mul))\n  (Cst((_2.to_nat))\n   (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0) x y))\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1))))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Corelib.Init.Nat.mul)) y\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     Constr(Corelib.Init.Datatypes.nat,0,1))))\n  (Cst((Corelib.Init.Nat.mul)) (Cst((Corelib.Init.Nat.add)) y x)\n   (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Nat.add)) y x)))))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "cbn; induction (y + x) as [|n IHn]; cbn; [now rewrite !Nat.add_0_r|]."
+        },
+        {
+          "text_range": {
+            "start": { "line": 74, "character": 2 },
+            "end": { "line": 74, "character": 72 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.mul))\n  (Cst((Corelib.Init.Nat.add)) y\n   (Cst((Corelib.Init.Datatypes.nat_rec))\n    fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n     Ind(Corelib.Init.Datatypes.nat,0)\n    Constr(Corelib.Init.Datatypes.nat,0,1)\n    fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n     fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n      (Constr(Corelib.Init.Datatypes.nat,0,2)\n       (Cst((Corelib.Init.Nat.add)) #2 #1))\n    n))\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1))))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Corelib.Init.Nat.mul)) y\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     Constr(Corelib.Init.Datatypes.nat,0,1))))\n  (Cst((Corelib.Init.Nat.mul)) n (Constr(Corelib.Init.Datatypes.nat,0,2) n))))"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.mul))\n  (Cst((Corelib.Init.Nat.add)) y\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Cst((Corelib.Init.Nat.add)) n\n     (Cst((Corelib.Init.Datatypes.nat_rec))\n      fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n       Ind(Corelib.Init.Datatypes.nat,0)\n      Constr(Corelib.Init.Datatypes.nat,0,1)\n      fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n       fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n        (Constr(Corelib.Init.Datatypes.nat,0,2)\n         (Cst((Corelib.Init.Nat.add)) #2 #1))\n      n))))\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1))))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Corelib.Init.Nat.mul)) y\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     Constr(Corelib.Init.Datatypes.nat,0,1))))\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Cst((Corelib.Init.Nat.add)) n\n     (Cst((Corelib.Init.Nat.mul)) n\n      (Constr(Corelib.Init.Datatypes.nat,0,2)\n       (Constr(Corelib.Init.Datatypes.nat,0,2) n))))))))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "rewrite <-plus_Sn_m, Nat.add_assoc, (Nat.add_comm y), <-Nat.add_assoc."
+        },
+        {
+          "text_range": {
+            "start": { "line": 75, "character": 2 },
+            "end": { "line": 75, "character": 66 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.mul))\n  (Cst((Corelib.Init.Nat.add)) y\n   (Cst((Corelib.Init.Datatypes.nat_rec))\n    fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n     Ind(Corelib.Init.Datatypes.nat,0)\n    Constr(Corelib.Init.Datatypes.nat,0,1)\n    fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n     fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n      (Constr(Corelib.Init.Datatypes.nat,0,2)\n       (Cst((Corelib.Init.Nat.add)) #2 #1))\n    n))\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1))))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Corelib.Init.Nat.mul)) y\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     Constr(Corelib.Init.Datatypes.nat,0,1))))\n  (Cst((Corelib.Init.Nat.mul)) n (Constr(Corelib.Init.Datatypes.nat,0,2) n))))"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.mul))\n  (Cst((Stdlib.Arith.PeanoNat.Nat.add,Corelib.Init.Nat.add))\n   (Constr(Corelib.Init.Datatypes.nat,0,2) n)\n   (Cst((Stdlib.Arith.PeanoNat.Nat.add,Corelib.Init.Nat.add)) y\n    (Cst((Corelib.Init.Datatypes.nat_rec))\n     fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n      Ind(Corelib.Init.Datatypes.nat,0)\n     Constr(Corelib.Init.Datatypes.nat,0,1)\n     fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n      fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n       (Constr(Corelib.Init.Datatypes.nat,0,2)\n        (Cst((Corelib.Init.Nat.add)) #2 #1))\n     n)))\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1))))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Corelib.Init.Nat.mul)) y\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     Constr(Corelib.Init.Datatypes.nat,0,1))))\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Cst((Corelib.Init.Nat.add)) n\n     (Cst((Corelib.Init.Nat.mul)) n\n      (Constr(Corelib.Init.Datatypes.nat,0,2)\n       (Constr(Corelib.Init.Datatypes.nat,0,2) n))))))))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "rewrite Nat.mul_add_distr_r, IHn, Nat.add_comm, <-Nat.add_assoc."
+        },
+        {
+          "text_range": {
+            "start": { "line": 76, "character": 2 },
+            "end": { "line": 76, "character": 33 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.mul))\n  (Cst((Corelib.Init.Nat.add)) y\n   (Cst((Corelib.Init.Datatypes.nat_rec))\n    fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n     Ind(Corelib.Init.Datatypes.nat,0)\n    Constr(Corelib.Init.Datatypes.nat,0,1)\n    fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n     fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n      (Constr(Corelib.Init.Datatypes.nat,0,2)\n       (Cst((Corelib.Init.Nat.add)) #2 #1))\n    n))\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1))))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Corelib.Init.Nat.mul)) y\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     Constr(Corelib.Init.Datatypes.nat,0,1))))\n  (Cst((Corelib.Init.Nat.mul)) n (Constr(Corelib.Init.Datatypes.nat,0,2) n))))"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Stdlib.Arith.PeanoNat.Nat.add,Corelib.Init.Nat.add))\n  (Cst((Corelib.Init.Nat.mul)) y\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     Constr(Corelib.Init.Datatypes.nat,0,1))))\n  (Cst((Stdlib.Arith.PeanoNat.Nat.add,Corelib.Init.Nat.add))\n   (Cst((Corelib.Init.Nat.mul)) n (Constr(Corelib.Init.Datatypes.nat,0,2) n))\n   (Cst((Stdlib.Arith.PeanoNat.Nat.mul,Corelib.Init.Nat.mul))\n    (Constr(Corelib.Init.Datatypes.nat,0,2) n)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     (Constr(Corelib.Init.Datatypes.nat,0,2)\n      Constr(Corelib.Init.Datatypes.nat,0,1))))))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Corelib.Init.Nat.mul)) y\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     Constr(Corelib.Init.Datatypes.nat,0,1))))\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Cst((Corelib.Init.Nat.add)) n\n     (Cst((Corelib.Init.Nat.mul)) n\n      (Constr(Corelib.Init.Datatypes.nat,0,2)\n       (Constr(Corelib.Init.Datatypes.nat,0,2) n))))))))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "apply f_equal2; [reflexivity|]."
+        },
+        {
+          "text_range": {
+            "start": { "line": 77, "character": 2 },
+            "end": { "line": 77, "character": 46 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.mul))\n  (Cst((Corelib.Init.Nat.add)) y\n   (Cst((Corelib.Init.Datatypes.nat_rec))\n    fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n     Ind(Corelib.Init.Datatypes.nat,0)\n    Constr(Corelib.Init.Datatypes.nat,0,1)\n    fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n     fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n      (Constr(Corelib.Init.Datatypes.nat,0,2)\n       (Cst((Corelib.Init.Nat.add)) #2 #1))\n    n))\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1))))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Corelib.Init.Nat.mul)) y\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     Constr(Corelib.Init.Datatypes.nat,0,1))))\n  (Cst((Corelib.Init.Nat.mul)) n (Constr(Corelib.Init.Datatypes.nat,0,2) n))))"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Stdlib.Arith.PeanoNat.Nat.add,Corelib.Init.Nat.add))\n  (Cst((Corelib.Init.Nat.mul)) n (Constr(Corelib.Init.Datatypes.nat,0,2) n))\n  (Cst((Stdlib.Arith.PeanoNat.Nat.mul,Corelib.Init.Nat.mul))\n   (Constr(Corelib.Init.Datatypes.nat,0,2) n)\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     Constr(Corelib.Init.Datatypes.nat,0,1)))))\n (Constr(Corelib.Init.Datatypes.nat,0,2)\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Cst((Corelib.Init.Nat.add)) n\n    (Cst((Corelib.Init.Nat.mul)) n\n     (Constr(Corelib.Init.Datatypes.nat,0,2)\n      (Constr(Corelib.Init.Datatypes.nat,0,2) n)))))))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "rewrite Nat.mul_comm, <-Nat.mul_add_distr_l."
+        },
+        {
+          "text_range": {
+            "start": { "line": 78, "character": 2 },
+            "end": { "line": 78, "character": 55 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.mul))\n  (Cst((Corelib.Init.Nat.add)) y\n   (Cst((Corelib.Init.Datatypes.nat_rec))\n    fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n     Ind(Corelib.Init.Datatypes.nat,0)\n    Constr(Corelib.Init.Datatypes.nat,0,1)\n    fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n     fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n      (Constr(Corelib.Init.Datatypes.nat,0,2)\n       (Cst((Corelib.Init.Nat.add)) #2 #1))\n    n))\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1))))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Corelib.Init.Nat.mul)) y\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     Constr(Corelib.Init.Datatypes.nat,0,1))))\n  (Cst((Corelib.Init.Nat.mul)) n (Constr(Corelib.Init.Datatypes.nat,0,2) n))))"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Stdlib.Arith.PeanoNat.Nat.mul,Corelib.Init.Nat.mul))\n  (Constr(Corelib.Init.Datatypes.nat,0,2) n)\n  (Cst((Stdlib.Arith.PeanoNat.Nat.add,Corelib.Init.Nat.add)) n\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     Constr(Corelib.Init.Datatypes.nat,0,1)))))\n (Constr(Corelib.Init.Datatypes.nat,0,2)\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Cst((Corelib.Init.Nat.add)) n\n    (Cst((Corelib.Init.Nat.mul)) n\n     (Constr(Corelib.Init.Datatypes.nat,0,2)\n      (Constr(Corelib.Init.Datatypes.nat,0,2) n)))))))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "rewrite <-!plus_Sn_m, <-(Nat.mul_1_l (S (S n))) at 1."
+        },
+        {
+          "text_range": {
+            "start": { "line": 79, "character": 2 },
+            "end": { "line": 79, "character": 32 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.mul))\n  (Cst((Corelib.Init.Nat.add)) y\n   (Cst((Corelib.Init.Datatypes.nat_rec))\n    fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n     Ind(Corelib.Init.Datatypes.nat,0)\n    Constr(Corelib.Init.Datatypes.nat,0,1)\n    fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n     fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n      (Constr(Corelib.Init.Datatypes.nat,0,2)\n       (Cst((Corelib.Init.Nat.add)) #2 #1))\n    n))\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1))))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Corelib.Init.Nat.mul)) y\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     Constr(Corelib.Init.Datatypes.nat,0,1))))\n  (Cst((Corelib.Init.Nat.mul)) n (Constr(Corelib.Init.Datatypes.nat,0,2) n))))"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Stdlib.Arith.PeanoNat.Nat.mul,Corelib.Init.Nat.mul))\n  (Constr(Corelib.Init.Datatypes.nat,0,2) n)\n  (Cst((Stdlib.Arith.PeanoNat.Nat.add,Corelib.Init.Nat.add)) n\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     Constr(Corelib.Init.Datatypes.nat,0,1)))))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Stdlib.Arith.PeanoNat.Nat.mul,Corelib.Init.Nat.mul))\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1))\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2) n)))\n  (Cst((Corelib.Init.Nat.mul)) n\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2) n)))))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "rewrite <-Nat.mul_add_distr_r."
+        },
+        {
+          "text_range": {
+            "start": { "line": 80, "character": 2 },
+            "end": { "line": 80, "character": 65 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "n" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "IHn" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.mul))\n  (Cst((Corelib.Init.Nat.add)) y\n   (Cst((Corelib.Init.Datatypes.nat_rec))\n    fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n     Ind(Corelib.Init.Datatypes.nat,0)\n    Constr(Corelib.Init.Datatypes.nat,0,1)\n    fun i:Ind(Corelib.Init.Datatypes.nat,0) =>\n     fun m:Ind(Corelib.Init.Datatypes.nat,0) =>\n      (Constr(Corelib.Init.Datatypes.nat,0,2)\n       (Cst((Corelib.Init.Nat.add)) #2 #1))\n    n))\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1))))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Corelib.Init.Nat.mul)) y\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     Constr(Corelib.Init.Datatypes.nat,0,1))))\n  (Cst((Corelib.Init.Nat.mul)) n (Constr(Corelib.Init.Datatypes.nat,0,2) n))))"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Stdlib.Arith.PeanoNat.Nat.mul,Corelib.Init.Nat.mul))\n  (Constr(Corelib.Init.Datatypes.nat,0,2) n)\n  (Cst((Stdlib.Arith.PeanoNat.Nat.add,Corelib.Init.Nat.add)) n\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     Constr(Corelib.Init.Datatypes.nat,0,1)))))\n (Cst((Stdlib.Arith.PeanoNat.Nat.mul,Corelib.Init.Nat.mul))\n  (Cst((Stdlib.Arith.PeanoNat.Nat.add,Corelib.Init.Nat.add))\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1))\n   n)\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Constr(Corelib.Init.Datatypes.nat,0,2) n))))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "now change 2 with (1 + 1); rewrite Nat.add_assoc, !Nat.add_1_r."
+        },
+        {
+          "text_range": {
+            "start": { "line": 81, "character": 0 },
+            "end": { "line": 81, "character": 4 }
+          },
+          "goals": [],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Proof_end" ],
+          "response": "Qed."
+        }
+      ]
+    },
+    {
+      "name": "to_nat_spec2",
+      "consts": [
+        {
+          "name": "to_nat_spec",
+          "of_type": "forall x:Ind(Corelib.Init.Datatypes.nat,0),\n forall y:Ind(Corelib.Init.Datatypes.nat,0),\n  (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((Corelib.Init.Nat.mul))\n    (Cst((_2.to_nat))\n     (Constr(Corelib.Init.Datatypes.prod,0,1)\n      Ind(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0) #2\n      #1))\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     (Constr(Corelib.Init.Datatypes.nat,0,2)\n      Constr(Corelib.Init.Datatypes.nat,0,1))))\n   (Cst((Corelib.Init.Nat.add))\n    (Cst((Corelib.Init.Nat.mul)) #1\n     (Constr(Corelib.Init.Datatypes.nat,0,2)\n      (Constr(Corelib.Init.Datatypes.nat,0,2)\n       Constr(Corelib.Init.Datatypes.nat,0,1))))\n    (Cst((Corelib.Init.Nat.mul)) (Cst((Corelib.Init.Nat.add)) #1 #2)\n     (Constr(Corelib.Init.Datatypes.nat,0,2)\n      (Cst((Corelib.Init.Nat.add)) #1 #2)))))"
+        },
+        {
+          "name": "of_nat_inj",
+          "of_type": "forall n:Ind(Corelib.Init.Datatypes.nat,0),\n forall m:Ind(Corelib.Init.Datatypes.nat,0),\n  ((Ind(Corelib.Init.Logic.eq,0)\n    (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n     Ind(Corelib.Init.Datatypes.nat,0))\n    (Cst((_2.of_nat)) #2) (Cst((_2.of_nat)) #1)) ->\n  (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0) #3 #2))"
+        },
+        {
+          "name": "cancel_to_of",
+          "of_type": "forall n:Ind(Corelib.Init.Datatypes.nat,0),\n (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n  (Cst((_2.to_nat)) (Cst((_2.of_nat)) #1)) #1)"
+        },
+        {
+          "name": "to_nat_inj",
+          "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n forall q:(Ind(Corelib.Init.Datatypes.prod,0)\n           Ind(Corelib.Init.Datatypes.nat,0)\n           Ind(Corelib.Init.Datatypes.nat,0)),\n  ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n    (Cst((_2.to_nat)) #2) (Cst((_2.to_nat)) #1)) ->\n  (Ind(Corelib.Init.Logic.eq,0)\n   (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0))\n   #3 #2))"
+        },
+        {
+          "name": "cancel_of_to",
+          "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) (Cst((_2.to_nat)) #1)) #1)"
+        },
+        {
+          "name": "of_nat",
+          "of_type": "forall n:Ind(Corelib.Init.Datatypes.nat,0),\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))"
+        },
+        {
+          "name": "to_nat",
+          "of_type": "forall pat:(Ind(Corelib.Init.Datatypes.prod,0)\n            Ind(Corelib.Init.Datatypes.nat,0)\n            Ind(Corelib.Init.Datatypes.nat,0)),\n Ind(Corelib.Init.Datatypes.nat,0)"
+        }
+      ],
+      "responses": [
+        {
+          "text_range": {
+            "start": { "line": 85, "character": 0 },
+            "end": { "line": 85, "character": 6 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0) x y))\n (Cst((Corelib.Init.Nat.add)) y\n  (Cst((Stdlib.Arith.PeanoNat.Nat.div,Corelib.Init.Nat.div))\n   (Cst((Corelib.Init.Nat.mul)) (Cst((Corelib.Init.Nat.add)) y x)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     (Cst((Corelib.Init.Nat.add)) y x)))\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     Constr(Corelib.Init.Datatypes.nat,0,1))))))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Proof_start" ],
+          "response": "Proof."
+        },
+        {
+          "text_range": {
+            "start": { "line": 86, "character": 2 },
+            "end": { "line": 86, "character": 60 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0) x y))\n (Cst((Corelib.Init.Nat.add)) y\n  (Cst((Stdlib.Arith.PeanoNat.Nat.div,Corelib.Init.Nat.div))\n   (Cst((Corelib.Init.Nat.mul)) (Cst((Corelib.Init.Nat.add)) y x)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     (Cst((Corelib.Init.Nat.add)) y x)))\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     Constr(Corelib.Init.Datatypes.nat,0,1))))))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "now rewrite <- Nat.div_add_l, <- to_nat_spec, Nat.div_mul."
+        },
+        {
+          "text_range": {
+            "start": { "line": 87, "character": 0 },
+            "end": { "line": 87, "character": 4 }
+          },
+          "goals": [],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Proof_end" ],
+          "response": "Qed."
+        }
+      ]
+    },
+    {
+      "name": "to_nat_non_decreasing",
+      "consts": [
+        {
+          "name": "to_nat_spec2",
+          "of_type": "forall x:Ind(Corelib.Init.Datatypes.nat,0),\n forall y:Ind(Corelib.Init.Datatypes.nat,0),\n  (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((_2.to_nat))\n    (Constr(Corelib.Init.Datatypes.prod,0,1)\n     Ind(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0) #2\n     #1))\n   (Cst((Corelib.Init.Nat.add)) #1\n    (Cst((Stdlib.Arith.PeanoNat.Nat.div,Corelib.Init.Nat.div))\n     (Cst((Corelib.Init.Nat.mul)) (Cst((Corelib.Init.Nat.add)) #1 #2)\n      (Constr(Corelib.Init.Datatypes.nat,0,2)\n       (Cst((Corelib.Init.Nat.add)) #1 #2)))\n     (Constr(Corelib.Init.Datatypes.nat,0,2)\n      (Constr(Corelib.Init.Datatypes.nat,0,2)\n       Constr(Corelib.Init.Datatypes.nat,0,1))))))"
+        },
+        {
+          "name": "to_nat_spec",
+          "of_type": "forall x:Ind(Corelib.Init.Datatypes.nat,0),\n forall y:Ind(Corelib.Init.Datatypes.nat,0),\n  (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((Corelib.Init.Nat.mul))\n    (Cst((_2.to_nat))\n     (Constr(Corelib.Init.Datatypes.prod,0,1)\n      Ind(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0) #2\n      #1))\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     (Constr(Corelib.Init.Datatypes.nat,0,2)\n      Constr(Corelib.Init.Datatypes.nat,0,1))))\n   (Cst((Corelib.Init.Nat.add))\n    (Cst((Corelib.Init.Nat.mul)) #1\n     (Constr(Corelib.Init.Datatypes.nat,0,2)\n      (Constr(Corelib.Init.Datatypes.nat,0,2)\n       Constr(Corelib.Init.Datatypes.nat,0,1))))\n    (Cst((Corelib.Init.Nat.mul)) (Cst((Corelib.Init.Nat.add)) #1 #2)\n     (Constr(Corelib.Init.Datatypes.nat,0,2)\n      (Cst((Corelib.Init.Nat.add)) #1 #2)))))"
+        },
+        {
+          "name": "of_nat_inj",
+          "of_type": "forall n:Ind(Corelib.Init.Datatypes.nat,0),\n forall m:Ind(Corelib.Init.Datatypes.nat,0),\n  ((Ind(Corelib.Init.Logic.eq,0)\n    (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n     Ind(Corelib.Init.Datatypes.nat,0))\n    (Cst((_2.of_nat)) #2) (Cst((_2.of_nat)) #1)) ->\n  (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0) #3 #2))"
+        },
+        {
+          "name": "cancel_to_of",
+          "of_type": "forall n:Ind(Corelib.Init.Datatypes.nat,0),\n (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n  (Cst((_2.to_nat)) (Cst((_2.of_nat)) #1)) #1)"
+        },
+        {
+          "name": "to_nat_inj",
+          "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n forall q:(Ind(Corelib.Init.Datatypes.prod,0)\n           Ind(Corelib.Init.Datatypes.nat,0)\n           Ind(Corelib.Init.Datatypes.nat,0)),\n  ((Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n    (Cst((_2.to_nat)) #2) (Cst((_2.to_nat)) #1)) ->\n  (Ind(Corelib.Init.Logic.eq,0)\n   (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0))\n   #3 #2))"
+        },
+        {
+          "name": "cancel_of_to",
+          "of_type": "forall p:(Ind(Corelib.Init.Datatypes.prod,0)\n          Ind(Corelib.Init.Datatypes.nat,0)\n          Ind(Corelib.Init.Datatypes.nat,0)),\n (Ind(Corelib.Init.Logic.eq,0)\n  (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0))\n  (Cst((_2.of_nat)) (Cst((_2.to_nat)) #1)) #1)"
+        },
+        {
+          "name": "of_nat",
+          "of_type": "forall n:Ind(Corelib.Init.Datatypes.nat,0),\n (Ind(Corelib.Init.Datatypes.prod,0) Ind(Corelib.Init.Datatypes.nat,0)\n  Ind(Corelib.Init.Datatypes.nat,0))"
+        },
+        {
+          "name": "to_nat",
+          "of_type": "forall pat:(Ind(Corelib.Init.Datatypes.prod,0)\n            Ind(Corelib.Init.Datatypes.nat,0)\n            Ind(Corelib.Init.Datatypes.nat,0)),\n Ind(Corelib.Init.Datatypes.nat,0)"
+        }
+      ],
+      "responses": [
+        {
+          "text_range": {
+            "start": { "line": 92, "character": 0 },
+            "end": { "line": 92, "character": 6 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Peano.le,0) (Cst((Corelib.Init.Nat.add)) y x)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0) x y)))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Proof_start" ],
+          "response": "Proof."
+        },
+        {
+          "text_range": {
+            "start": { "line": 93, "character": 2 },
+            "end": { "line": 93, "character": 31 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Peano.le,0) (Cst((Corelib.Init.Nat.add)) y x)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0) x y)))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "pose proof (to_nat_spec x y)."
+        },
+        {
+          "text_range": {
+            "start": { "line": 94, "character": 2 },
+            "end": { "line": 94, "character": 54 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "H" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.mul))\n  (Cst((_2.to_nat))\n   (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0) x y))\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1))))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Corelib.Init.Nat.mul)) y\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     Constr(Corelib.Init.Datatypes.nat,0,1))))\n  (Cst((Corelib.Init.Nat.mul)) (Cst((Corelib.Init.Nat.add)) y x)\n   (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Nat.add)) y x)))))"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Peano.le,0) (Cst((Corelib.Init.Nat.add)) y x)\n (Cst((_2.to_nat))\n  (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n   Ind(Corelib.Init.Datatypes.nat,0) x y)))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "rewrite (Nat.mul_le_mono_pos_r _ _ 2 Nat.lt_0_2), H."
+        },
+        {
+          "text_range": {
+            "start": { "line": 95, "character": 2 },
+            "end": { "line": 95, "character": 51 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "H" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.mul))\n  (Cst((_2.to_nat))\n   (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0) x y))\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1))))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Corelib.Init.Nat.mul)) y\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     Constr(Corelib.Init.Datatypes.nat,0,1))))\n  (Cst((Corelib.Init.Nat.mul)) (Cst((Corelib.Init.Nat.add)) y x)\n   (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Nat.add)) y x)))))"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Peano.le,0)\n (Cst((Stdlib.Arith.PeanoNat.Nat.mul,Corelib.Init.Nat.mul))\n  (Cst((Corelib.Init.Nat.add)) y x)\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1))))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Corelib.Init.Nat.mul)) y\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     Constr(Corelib.Init.Datatypes.nat,0,1))))\n  (Cst((Corelib.Init.Nat.mul)) (Cst((Corelib.Init.Nat.add)) y x)\n   (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Nat.add)) y x)))))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "rewrite Nat.mul_add_distr_r, <-Nat.add_le_mono_l."
+        },
+        {
+          "text_range": {
+            "start": { "line": 96, "character": 2 },
+            "end": { "line": 96, "character": 59 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "H" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.mul))\n  (Cst((_2.to_nat))\n   (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0) x y))\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1))))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Corelib.Init.Nat.mul)) y\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     Constr(Corelib.Init.Datatypes.nat,0,1))))\n  (Cst((Corelib.Init.Nat.mul)) (Cst((Corelib.Init.Nat.add)) y x)\n   (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Nat.add)) y x)))))"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Peano.le,0)\n (Cst((Stdlib.Arith.PeanoNat.Nat.mul,Corelib.Init.Nat.mul)) x\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1))))\n (Cst((Corelib.Init.Nat.mul)) (Cst((Corelib.Init.Nat.add)) y x)\n  (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Nat.add)) y x))))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "case x as [|x]; [now rewrite Nat.mul_0_l; apply le_0_n|]."
+        },
+        {
+          "text_range": {
+            "start": { "line": 97, "character": 2 },
+            "end": { "line": 97, "character": 80 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "H" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.mul))\n  (Cst((_2.to_nat))\n   (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0)\n    (Constr(Corelib.Init.Datatypes.nat,0,2) x) y))\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1))))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Corelib.Init.Nat.mul)) y\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     Constr(Corelib.Init.Datatypes.nat,0,1))))\n  (Cst((Corelib.Init.Nat.mul))\n   (Cst((Corelib.Init.Nat.add)) y (Constr(Corelib.Init.Datatypes.nat,0,2) x))\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Cst((Corelib.Init.Nat.add)) y\n     (Constr(Corelib.Init.Datatypes.nat,0,2) x))))))"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Peano.le,0)\n (Cst((Stdlib.Arith.PeanoNat.Nat.mul,Corelib.Init.Nat.mul))\n  (Constr(Corelib.Init.Datatypes.nat,0,2) x)\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1))))\n (Cst((Corelib.Init.Nat.mul))\n  (Cst((Corelib.Init.Nat.add)) y (Constr(Corelib.Init.Datatypes.nat,0,2) x))\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Cst((Corelib.Init.Nat.add)) y (Constr(Corelib.Init.Datatypes.nat,0,2) x)))))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "rewrite Nat.mul_add_distr_r, <-(Nat.add_0_l (S x * 2)); apply Nat.add_le_mono."
+        },
+        {
+          "text_range": {
+            "start": { "line": 98, "character": 4 },
+            "end": { "line": 98, "character": 21 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "H" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.mul))\n  (Cst((_2.to_nat))\n   (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0)\n    (Constr(Corelib.Init.Datatypes.nat,0,2) x) y))\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1))))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Corelib.Init.Nat.mul)) y\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     Constr(Corelib.Init.Datatypes.nat,0,1))))\n  (Cst((Corelib.Init.Nat.mul))\n   (Cst((Corelib.Init.Nat.add)) y (Constr(Corelib.Init.Datatypes.nat,0,2) x))\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Cst((Corelib.Init.Nat.add)) y\n     (Constr(Corelib.Init.Datatypes.nat,0,2) x))))))"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Peano.le,0) Constr(Corelib.Init.Datatypes.nat,0,1)\n (Cst((Stdlib.Arith.PeanoNat.Nat.mul,Corelib.Init.Nat.mul)) y\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Cst((Corelib.Init.Nat.add)) y (Constr(Corelib.Init.Datatypes.nat,0,2) x)))))"
+            },
+            {
+              "hyps": [
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "H" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.mul))\n  (Cst((_2.to_nat))\n   (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0)\n    (Constr(Corelib.Init.Datatypes.nat,0,2) x) y))\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1))))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Corelib.Init.Nat.mul)) y\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     Constr(Corelib.Init.Datatypes.nat,0,1))))\n  (Cst((Corelib.Init.Nat.mul))\n   (Cst((Corelib.Init.Nat.add)) y (Constr(Corelib.Init.Datatypes.nat,0,2) x))\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Cst((Corelib.Init.Nat.add)) y\n     (Constr(Corelib.Init.Datatypes.nat,0,2) x))))))"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Peano.le,0)\n (Cst((Corelib.Init.Nat.mul)) (Constr(Corelib.Init.Datatypes.nat,0,2) x)\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1))))\n (Cst((Stdlib.Arith.PeanoNat.Nat.mul,Corelib.Init.Nat.mul))\n  (Constr(Corelib.Init.Datatypes.nat,0,2) x)\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Cst((Corelib.Init.Nat.add)) y (Constr(Corelib.Init.Datatypes.nat,0,2) x)))))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "now apply le_0_n."
+        },
+        {
+          "text_range": {
+            "start": { "line": 99, "character": 2 },
+            "end": { "line": 99, "character": 26 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "H" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.mul))\n  (Cst((_2.to_nat))\n   (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0)\n    (Constr(Corelib.Init.Datatypes.nat,0,2) x) y))\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1))))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Corelib.Init.Nat.mul)) y\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     Constr(Corelib.Init.Datatypes.nat,0,1))))\n  (Cst((Corelib.Init.Nat.mul))\n   (Cst((Corelib.Init.Nat.add)) y (Constr(Corelib.Init.Datatypes.nat,0,2) x))\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Cst((Corelib.Init.Nat.add)) y\n     (Constr(Corelib.Init.Datatypes.nat,0,2) x))))))"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Peano.le,0)\n (Cst((Corelib.Init.Nat.mul)) (Constr(Corelib.Init.Datatypes.nat,0,2) x)\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1))))\n (Cst((Stdlib.Arith.PeanoNat.Nat.mul,Corelib.Init.Nat.mul))\n  (Constr(Corelib.Init.Datatypes.nat,0,2) x)\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Cst((Corelib.Init.Nat.add)) y (Constr(Corelib.Init.Datatypes.nat,0,2) x)))))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "apply Nat.mul_le_mono_l."
+        },
+        {
+          "text_range": {
+            "start": { "line": 100, "character": 2 },
+            "end": { "line": 100, "character": 53 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "H" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.mul))\n  (Cst((_2.to_nat))\n   (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0)\n    (Constr(Corelib.Init.Datatypes.nat,0,2) x) y))\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1))))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Corelib.Init.Nat.mul)) y\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     Constr(Corelib.Init.Datatypes.nat,0,1))))\n  (Cst((Corelib.Init.Nat.mul))\n   (Cst((Corelib.Init.Nat.add)) y (Constr(Corelib.Init.Datatypes.nat,0,2) x))\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Cst((Corelib.Init.Nat.add)) y\n     (Constr(Corelib.Init.Datatypes.nat,0,2) x))))))"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Peano.le,0)\n (Constr(Corelib.Init.Datatypes.nat,0,2)\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   Constr(Corelib.Init.Datatypes.nat,0,1)))\n (Constr(Corelib.Init.Datatypes.nat,0,2)\n  (Cst((Corelib.Init.Nat.add)) y (Constr(Corelib.Init.Datatypes.nat,0,2) x))))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x)."
+        },
+        {
+          "text_range": {
+            "start": { "line": 101, "character": 0 },
+            "end": { "line": 101, "character": 63 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "x" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "y" ],
+                  "of_type": "Ind(Corelib.Init.Datatypes.nat,0)"
+                },
+                {
+                  "names": [ "H" ],
+                  "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.mul))\n  (Cst((_2.to_nat))\n   (Constr(Corelib.Init.Datatypes.prod,0,1) Ind(Corelib.Init.Datatypes.nat,0)\n    Ind(Corelib.Init.Datatypes.nat,0)\n    (Constr(Corelib.Init.Datatypes.nat,0,2) x) y))\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1))))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Corelib.Init.Nat.mul)) y\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     Constr(Corelib.Init.Datatypes.nat,0,1))))\n  (Cst((Corelib.Init.Nat.mul))\n   (Cst((Corelib.Init.Nat.add)) y (Constr(Corelib.Init.Datatypes.nat,0,2) x))\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    (Cst((Corelib.Init.Nat.add)) y\n     (Constr(Corelib.Init.Datatypes.nat,0,2) x))))))"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Peano.le,0)\n (Constr(Corelib.Init.Datatypes.nat,0,2)\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   Constr(Corelib.Init.Datatypes.nat,0,1)))\n (Cst((Stdlib.Arith.PeanoNat.Nat.add,Corelib.Init.Nat.add))\n  (Cst((Corelib.Init.Nat.add)) y\n   (Cst((Stdlib.Arith.PeanoNat.Nat.add,Corelib.Init.Nat.add)) x\n    (Constr(Corelib.Init.Datatypes.nat,0,2)\n     Constr(Corelib.Init.Datatypes.nat,0,1))))\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   Constr(Corelib.Init.Datatypes.nat,0,1))))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l."
+        },
+        {
+          "text_range": {
+            "start": { "line": 101, "character": 63 },
+            "end": { "line": 101, "character": 63 }
+          },
+          "goals": [],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Empty" ],
+          "response": ""
+        }
+      ]
+    }
+  ]
+}

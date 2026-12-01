@@ -1,0 +1,18 @@
+beam: [now rewrite  ⁇ .opp_lt_mono_iff,  ⁇ .lt_comm. <RESPONSE_3>,
+now rewrite  ⁇ .opp_lt_mono_iff, <- Pos.s_bound_remall. <RESPONSE_3>,
+now rewrite  ⁇ .opp_lt_mono_iff,  ⁇ .lt_succ_r. <RESPONSE_3>,
+now rewrite  ⁇ .mul_comm. <RESPONSE_3>,
+now rewrite  ⁇ .opp_lt_mono. <RESPONSE_3>,
+]
+topk: [now rewrite  ⁇ .div_lt_mono,  ⁇ .ldiff_succ_r. <RESPONSE_3>,
+now rewrite  ⁇ .exact (id_le_pos || (now rewrite  ⁇ .mod_l x #72). <RESPONSE_3>,
+now rewrite  ⁇ .mod_lt_mono_iff,  ⁇ .lt_add_r. <RESPONSE_3>,
+now rewrite  ⁇ .Izsimpl__r. <RESPONSE_3>,
+now apply Pos.size_le. <RESPONSE_3>,
+]
+topp: [now rewrite  ⁇ .divide_nonneg_r. <RESPONSE_3>,
+now rewrite  ⁇ .divide_nonneg_r. <RESPONSE_3>,
+now rewrite  ⁇ .divide_nonneg_r. <RESPONSE_3>,
+now rewrite  ⁇ .divide_nonneg_r. <RESPONSE_3>,
+now rewrite  ⁇ .divide_nonneg_r. <RESPONSE_3>,
+]

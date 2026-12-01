@@ -1,0 +1,21 @@
+beam: [
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0) Constr(Corelib.Init.Datatypes.nat,0,1) Ind(Corelib.Init.Datatypes.nat,0,1) Ind(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0) Ind(Corelib,
+rewrite <-(Nat.add_1_r (y + _)), <-(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0) Constr(Corelib.Init.Datatypes.nat,0,1) Ind(Corelib.Init.Datatypes.nat,0,1) Ind(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0) Constr(Corelib.Init.Datatypes.nat,0,1)))) (Cst((Corelib.Init.Nat.add)) y,
+rewrite <-(Nat.add_1_r (y + _)), <-(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0) Constr(Corelib.Init.Datatypes.nat,0,1) Ind(Corelib.Init.Datatypes.nat,0,1) Ind(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0) Constr(Corelib.Init.Datatypes.nat,0,1)))) (Constr(Corelib.Init.Datatypes.nat,0,2) (,
+rewrite <-(Nat.add_1_r (y + _)), <-(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0) Constr(Corelib.Init.Datatypes.nat,0,1) Ind(Corelib.Init.Datatypes.nat,0,1) Ind(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0) (Cst((,
+]
+topk: [
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+]
+topp: [
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+]

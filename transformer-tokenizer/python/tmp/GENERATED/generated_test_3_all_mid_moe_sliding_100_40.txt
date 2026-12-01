@@ -1,0 +1,18 @@
+beam: [simpl. <RESPONSE_3>,
+repeat rewrite  ⁇ .pos_opp_l; lia. <RESPONSE_3>,
+repeat constructor; apply  ⁇ .pos_sub_1. <RESPONSE_3>,
+repeat constructor; apply  ⁇ .pos_add_r. <RESPONSE_3>,
+repeat constructor; apply  ⁇ .pos_div_er_bound. <RESPONSE_3>,
+]
+topk: [simpl. <RESPONSE_3>,
+destruct p. <RESPONSE_3>,
+simpl. <RESPONSE_3>,
+repeat rewrite  ⁇ .max_l, <- IHn by (rewrite <- Heqz', Hi. <RESPONSE_3>,
+repeat rewrite  ⁇ .pos_opp_l; lia. <RESPONSE_3>,
+]
+topp: [simpl. <RESPONSE_3>,
+simpl. <RESPONSE_3>,
+simpl. <RESPONSE_3>,
+simpl. <RESPONSE_3>,
+simpl. <RESPONSE_3>,
+]

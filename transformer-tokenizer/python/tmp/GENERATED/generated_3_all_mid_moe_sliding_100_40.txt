@@ -1,0 +1,18 @@
+beam: [+ <RESPONSE_3>,
+constructor; now rewrite Nat.add_0_r. <RESPONSE_3>,
+constructor; now reflexivity. <RESPONSE_3>,
+now left. <RESPONSE_3>,
+constructor. <RESPONSE_3>,
+]
+topk: [+ <RESPONSE_3>,
+constructor; now rewrite Nat.add_0_r. <RESPONSE_3>,
++ <RESPONSE_3>,
++ <RESPONSE_3>,
++ <RESPONSE_3>,
+]
+topp: [+ <RESPONSE_3>,
++ <RESPONSE_3>,
++ <RESPONSE_3>,
++ <RESPONSE_3>,
++ <RESPONSE_3>,
+]

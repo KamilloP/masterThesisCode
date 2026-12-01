@@ -1,0 +1,6 @@
+(library
+ (name Tokenizer_plugin)
+ (public_name coq-lsp.plugin.tokenizer)
+ (preprocess
+  (pps ppx_deriving_yojson))
+ (libraries coq-lsp.fleche coq-lsp.lsp))

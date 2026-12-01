@@ -1,0 +1,36 @@
+beam: [rewrite <-Nat.add_l (Sn0 <HYP_3> <HYP_1> n:Ind(Corelib.Init.Datatypes.nat,0), ((Cst((Corelib.Init.Logic.iff)) (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0) (Cst((Corelib.Init.Nat.add)) #2)) <HYP_3> <GOAL_2> (Ind(Corelib.Init.Peano.le,0) Ind(Corelib.Init.Datatypes.nat,0) (Cst((Corelib,
+rewrite <-Nat.add_l (Sn0 <HYP_3> <HYP_1> n:Ind(Corelib.Init.Datatypes.nat,0), ((Cst((Corelib.Init.Logic.iff)) (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0) (Cst((Corelib.Init.Nat.add)) #1)) Constr(Corelib.Init.Datatypes.nat,0,1)))) <GOAL_3> <RESPONSE_2> - <RESPONSE_3>,
+rewrite <-Nat.add_l (Sn0 <HYP_3> <HYP_1> n:Ind(Corelib.Init.Datatypes.nat,0), ((Cst((Corelib.Init.Logic.iff)) (Ind(Corelib.Init.Peano.eq,0) Ind(Corelib.Init.Datatypes.nat,0) (Cst((Corelib.Init.Nat.add)) #1)) Constr(Corelib.Init.Datatypes.nat,0,1)))) <GOAL_3> <RESPONSE_2> - <RESPONSE_3>,
+rewrite <-Nat.add_l (Sn0 <HYP_3> <HYP_1> n:Ind(Corelib.Init.Datatypes.nat,0), ((Cst((Corelib.Init.Peano.iff)) (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0) (Cst((Corelib.Init.Nat.add)) #1)) Constr(Corelib.Init.Datatypes.nat,0,1)))) <GOAL_3> <RESPONSE_2> - <RESPONSE_3>,
+rewrite <-Nat.add_l (Sn0 <HYP_3> <HYP_1> n:Ind(Corelib.Init.Datatypes.nat,0), ((Cst((Corelib.Init.Logic.iff)) (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0) (Cst((Corelib.Init.Nat.add)) #2)) <HYP_3> <GOAL_2> (Ind(Corelib.Init.Peano.le,0) Ind(Corelib.Init.Datatypes.nat,0) (Constr(Corelib,
+]
+topk: [rewrite <- Nat. <RESPONSE_3>,
+split; simpl. <RESPONSE_3>,
+rewrite <- ? even_n. <RESPONSE_3>,
+rewrite <- Nat. <RESPONSE_3>,
+rewrite <- Nat. <RESPONSE_3>,
+]
+topp: [rewrite <- Nat. <RESPONSE_3>,
+rewrite <- Nat. <RESPONSE_3>,
+rewrite <- Nat. <RESPONSE_3>,
+rewrite <- Nat. <RESPONSE_3>,
+rewrite <- Nat. <RESPONSE_3>,
+]
+beam: [rewrite <-Nat.add_l (Sn0 <HYP_3> <HYP_1> n:Ind(Corelib.Init.Datatypes.nat,0), ((Cst((Corelib.Init.Logic.iff)) (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0) (Cst((Corelib.Init.Nat.add)) #2)) <HYP_3> <GOAL_2> (Ind(Corelib.Init.Peano.le,0) Ind(Corelib.Init.Datatypes.nat,0) (Cst((Corelib,
+rewrite <-Nat.add_l (Sn0 <HYP_3> <HYP_1> n:Ind(Corelib.Init.Datatypes.nat,0), ((Cst((Corelib.Init.Logic.iff)) (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0) (Cst((Corelib.Init.Nat.add)) #1)) Constr(Corelib.Init.Datatypes.nat,0,1)))) <GOAL_3> <RESPONSE_2> - <RESPONSE_3>,
+rewrite <-Nat.add_l (Sn0 <HYP_3> <HYP_1> n:Ind(Corelib.Init.Datatypes.nat,0), ((Cst((Corelib.Init.Logic.iff)) (Ind(Corelib.Init.Peano.eq,0) Ind(Corelib.Init.Datatypes.nat,0) (Cst((Corelib.Init.Nat.add)) #1)) Constr(Corelib.Init.Datatypes.nat,0,1)))) <GOAL_3> <RESPONSE_2> - <RESPONSE_3>,
+rewrite <-Nat.add_l (Sn0 <HYP_3> <HYP_1> n:Ind(Corelib.Init.Datatypes.nat,0), ((Cst((Corelib.Init.Peano.iff)) (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0) (Cst((Corelib.Init.Nat.add)) #1)) Constr(Corelib.Init.Datatypes.nat,0,1)))) <GOAL_3> <RESPONSE_2> - <RESPONSE_3>,
+rewrite <-Nat.add_l (Sn0 <HYP_3> <HYP_1> n:Ind(Corelib.Init.Datatypes.nat,0), ((Cst((Corelib.Init.Logic.iff)) (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0) (Cst((Corelib.Init.Nat.add)) #2)) <HYP_3> <GOAL_2> (Ind(Corelib.Init.Peano.le,0) Ind(Corelib.Init.Datatypes.nat,0) (Constr(Corelib,
+]
+topk: [rewrite <- Nat. <RESPONSE_3>,
+split; simpl. <RESPONSE_3>,
+rewrite <- ? even_n. <RESPONSE_3>,
+rewrite <- Nat. <RESPONSE_3>,
+rewrite <- Nat. <RESPONSE_3>,
+]
+topp: [rewrite <- Nat. <RESPONSE_3>,
+rewrite <- Nat. <RESPONSE_3>,
+rewrite <- Nat. <RESPONSE_3>,
+rewrite <- Nat. <RESPONSE_3>,
+rewrite <- Nat. <RESPONSE_3>,
+]

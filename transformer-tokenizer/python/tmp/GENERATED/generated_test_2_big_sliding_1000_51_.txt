@@ -1,0 +1,18 @@
+beam: [now rewrite Nat. <RESPONSE_3>,
+now rewrite <- Nat.add_assoc, Nat. <RESPONSE_3>,
+destruct (of_ry apply Nat. <RESPONSE_3>,
+now rewrite <- Nat.add_assoc, <-Nat.add_eq_nat_alt,1) n)). <RESPONSE_3>,
+now rewrite <- Nat.add_r, <-Nat.add_eq_nat_alt,1) n)). <RESPONSE_3>,
+]
+topk: [destruct (); rewrite <- Nat. <RESPONSE_3>,
+destruct (of_le_div2_double. <RESPONSE_3>,
+now rewrite Nat. <RESPONSE_3>,
+now rewrite add_int_r. <RESPONSE_3>,
+now <RESPONSE_3>,
+]
+topp: [destruct (P _ H <RESPONSE_3>,
+destruct (P _ H <RESPONSE_3>,
+destruct (P _ H <RESPONSE_3>,
+destruct (P _ H <RESPONSE_3>,
+destruct (P _ H <RESPONSE_3>,
+]

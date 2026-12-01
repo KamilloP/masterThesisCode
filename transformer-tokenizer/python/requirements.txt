@@ -1,0 +1,8 @@
+transformers
+tokenizers
+torch
+tqdm
+sentencepiece
+hydra-core
+wandb
+pytest

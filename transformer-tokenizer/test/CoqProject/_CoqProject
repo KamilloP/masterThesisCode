@@ -1,0 +1,8 @@
+# _CoqProject
+-Q . test
+
+-arg -w -arg -local-declaration
+-arg -w -arg +non-primitive-record
+-arg -rifrom -arg Stdlib.Lists -arg List
+
+test.v

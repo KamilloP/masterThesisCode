@@ -1,0 +1,6 @@
+sentencepiece: true
+spm_create_dataset: true
+spm_train_from_dataset: true
+spm_size: 1000
+src: models/tokenizer/data.txt
+prefix: models/tokenizer/coq_sp

@@ -1,0 +1,36 @@
+beam: [apply Nat.n. <RESPONSE_3>,
+now rewrite Nat. <RESPONSE_3>,
+apply Nat.mul_trans with (Snle_Sn0; do 2 cbn. <RESPONSE_3>,
+apply Nat.mul_trans with (Snle_Sn0; rewrite Nat. <RESPONSE_3>,
+apply Nat.mul_trans with (Snle_Sn0; rewrite <- IHn; apply Nat. <RESPONSE_3>,
+]
+topk: [apply Nat.n|]. <RESPONSE_3>,
+apply Nat.n. <RESPONSE_3>,
+apply Nat.div_distr_mono. <RESPONSE_3>,
+apply Nat.n. <RESPONSE_3>,
+apply Nat.n. <RESPONSE_3>,
+]
+topp: [apply Nat.n. <RESPONSE_3>,
+apply Nat.n. <RESPONSE_3>,
+apply Nat.n. <RESPONSE_3>,
+apply Nat.n. <RESPONSE_3>,
+apply Nat.n. <RESPONSE_3>,
+]
+beam: [apply Nat.n. <RESPONSE_3>,
+now rewrite Nat. <RESPONSE_3>,
+apply Nat.mul_trans with (Snle_Sn0; do 2 cbn. <RESPONSE_3>,
+apply Nat.mul_trans with (Snle_Sn0; rewrite Nat. <RESPONSE_3>,
+apply Nat.mul_trans with (Snle_Sn0; rewrite <- IHn; apply Nat. <RESPONSE_3>,
+]
+topk: [apply Nat.n|]. <RESPONSE_3>,
+apply Nat.n. <RESPONSE_3>,
+apply Nat.div_distr_mono. <RESPONSE_3>,
+apply Nat.n. <RESPONSE_3>,
+apply Nat.n. <RESPONSE_3>,
+]
+topp: [apply Nat.n. <RESPONSE_3>,
+apply Nat.n. <RESPONSE_3>,
+apply Nat.n. <RESPONSE_3>,
+apply Nat.n. <RESPONSE_3>,
+apply Nat.n. <RESPONSE_3>,
+]

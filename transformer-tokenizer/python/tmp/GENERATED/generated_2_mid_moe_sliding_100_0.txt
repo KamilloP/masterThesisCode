@@ -1,0 +1,18 @@
+beam: [Proof. <RESPONSE_3>,
+apply Proof. <RESPONSE_3>,
+apply Nat. <RESPONSE_3>,
+apply Nat.compare_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff,
+apply Nat.compare_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_eq,
+]
+topk: [Proof. <RESPONSE_3>,
+Proof. <RESPONSE_3>,
+Proof. <RESPONSE_3>,
+- <RESPONSE_3>,
+apply exists. <RESPONSE_3>,
+]
+topp: [Proof. <RESPONSE_3>,
+Proof. <RESPONSE_3>,
+Proof. <RESPONSE_3>,
+Proof. <RESPONSE_3>,
+Proof. <RESPONSE_3>,
+]

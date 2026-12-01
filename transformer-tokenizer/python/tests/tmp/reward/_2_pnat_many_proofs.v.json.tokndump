@@ -1,0 +1,535 @@
+{
+  "error_count": 0,
+  "proofs": [
+    {
+      "name": "inj_succ",
+      "consts": [],
+      "responses": [
+        {
+          "text_range": {
+            "start": { "line": 27, "character": 0 },
+            "end": { "line": 27, "character": 6 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "Ind(Corelib.Numbers.BinNums.positive,0)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n  (Cst((Stdlib.PArith.BinPos.Pos.succ,Corelib.BinNums.PosDef.Pos.succ)) p))\n (Constr(Corelib.Init.Datatypes.nat,0,2)\n  (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n   p)))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Proof_start" ],
+          "response": "Proof."
+        },
+        {
+          "text_range": {
+            "start": { "line": 28, "character": 0 },
+            "end": { "line": 28, "character": 14 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "Ind(Corelib.Numbers.BinNums.positive,0)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n  (Cst((Stdlib.PArith.BinPos.Pos.succ,Corelib.BinNums.PosDef.Pos.succ)) p))\n (Constr(Corelib.Init.Datatypes.nat,0,2)\n  (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n   p)))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "unfold to_nat."
+        },
+        {
+          "text_range": {
+            "start": { "line": 29, "character": 0 },
+            "end": { "line": 29, "character": 21 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "Ind(Corelib.Numbers.BinNums.positive,0)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Stdlib.PArith.BinPos.Pos.iter_op,Corelib.BinNums.PosDef.Pos.iter_op))\n  Ind(Corelib.Init.Datatypes.nat,0) Cst((Corelib.Init.Nat.add))\n  (Cst((Stdlib.PArith.BinPos.Pos.succ,Corelib.BinNums.PosDef.Pos.succ)) p)\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   Constr(Corelib.Init.Datatypes.nat,0,1)))\n (Constr(Corelib.Init.Datatypes.nat,0,2)\n  (Cst((Stdlib.PArith.BinPos.Pos.iter_op,Corelib.BinNums.PosDef.Pos.iter_op))\n   Ind(Corelib.Init.Datatypes.nat,0) Cst((Corelib.Init.Nat.add)) p\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1)))))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "rewrite iter_op_succ."
+        },
+        {
+          "text_range": {
+            "start": { "line": 30, "character": 0 },
+            "end": { "line": 30, "character": 1 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "Ind(Corelib.Numbers.BinNums.positive,0)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.add))\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   Constr(Corelib.Init.Datatypes.nat,0,1))\n  (Cst((Stdlib.PArith.BinPos.Pos.iter_op,Corelib.BinNums.PosDef.Pos.iter_op))\n   Ind(Corelib.Init.Datatypes.nat,0) Cst((Corelib.Init.Nat.add)) p\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1))))\n (Constr(Corelib.Init.Datatypes.nat,0,2)\n  (Cst((Stdlib.PArith.BinPos.Pos.iter_op,Corelib.BinNums.PosDef.Pos.iter_op))\n   Ind(Corelib.Init.Datatypes.nat,0) Cst((Corelib.Init.Nat.add)) p\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1)))))"
+            },
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "Ind(Corelib.Numbers.BinNums.positive,0)"
+                }
+              ],
+              "of_type": "forall x:Ind(Corelib.Init.Datatypes.nat,0),\n forall y:Ind(Corelib.Init.Datatypes.nat,0),\n  forall z:Ind(Corelib.Init.Datatypes.nat,0),\n   (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n    (Cst((Corelib.Init.Nat.add)) #3 (Cst((Corelib.Init.Nat.add)) #2 #1))\n    (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) #3 #2) #1))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Bullet" ],
+          "response": "-"
+        },
+        {
+          "text_range": {
+            "start": { "line": 31, "character": 0 },
+            "end": { "line": 31, "character": 8 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "Ind(Corelib.Numbers.BinNums.positive,0)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Corelib.Init.Nat.add))\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   Constr(Corelib.Init.Datatypes.nat,0,1))\n  (Cst((Stdlib.PArith.BinPos.Pos.iter_op,Corelib.BinNums.PosDef.Pos.iter_op))\n   Ind(Corelib.Init.Datatypes.nat,0) Cst((Corelib.Init.Nat.add)) p\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1))))\n (Constr(Corelib.Init.Datatypes.nat,0,2)\n  (Cst((Stdlib.PArith.BinPos.Pos.iter_op,Corelib.BinNums.PosDef.Pos.iter_op))\n   Ind(Corelib.Init.Datatypes.nat,0) Cst((Corelib.Init.Nat.add)) p\n   (Constr(Corelib.Init.Datatypes.nat,0,2)\n    Constr(Corelib.Init.Datatypes.nat,0,1)))))"
+            }
+          ],
+          "goals_other": {
+            "stack": [
+              [
+                [],
+                [
+                  {
+                    "of_type": "forall x:Ind(Corelib.Init.Datatypes.nat,0),\n forall y:Ind(Corelib.Init.Datatypes.nat,0),\n  forall z:Ind(Corelib.Init.Datatypes.nat,0),\n   (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n    (Cst((Corelib.Init.Nat.add)) #3 (Cst((Corelib.Init.Nat.add)) #2 #1))\n    (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) #3 #2) #1))",
+                    "hyps": [
+                      {
+                        "names": [ "p" ],
+                        "of_type": "Ind(Corelib.Numbers.BinNums.positive,0)"
+                      }
+                    ]
+                  }
+                ]
+              ]
+            ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Tactic" ],
+          "response": "trivial."
+        },
+        {
+          "text_range": {
+            "start": { "line": 32, "character": 0 },
+            "end": { "line": 32, "character": 1 }
+          },
+          "goals": [],
+          "goals_other": {
+            "stack": [
+              [
+                [],
+                [
+                  {
+                    "of_type": "forall x:Ind(Corelib.Init.Datatypes.nat,0),\n forall y:Ind(Corelib.Init.Datatypes.nat,0),\n  forall z:Ind(Corelib.Init.Datatypes.nat,0),\n   (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n    (Cst((Corelib.Init.Nat.add)) #3 (Cst((Corelib.Init.Nat.add)) #2 #1))\n    (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) #3 #2) #1))",
+                    "hyps": [
+                      {
+                        "names": [ "p" ],
+                        "of_type": "Ind(Corelib.Numbers.BinNums.positive,0)"
+                      }
+                    ]
+                  }
+                ]
+              ]
+            ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Bullet" ],
+          "response": "-"
+        },
+        {
+          "text_range": {
+            "start": { "line": 33, "character": 0 },
+            "end": { "line": 33, "character": 20 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "Ind(Corelib.Numbers.BinNums.positive,0)"
+                }
+              ],
+              "of_type": "forall x:Ind(Corelib.Init.Datatypes.nat,0),\n forall y:Ind(Corelib.Init.Datatypes.nat,0),\n  forall z:Ind(Corelib.Init.Datatypes.nat,0),\n   (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n    (Cst((Corelib.Init.Nat.add)) #3 (Cst((Corelib.Init.Nat.add)) #2 #1))\n    (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) #3 #2) #1))"
+            }
+          ],
+          "goals_other": {
+            "stack": [ [ [], [] ] ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Tactic" ],
+          "response": "apply Nat.add_assoc."
+        },
+        {
+          "text_range": {
+            "start": { "line": 34, "character": 0 },
+            "end": { "line": 34, "character": 4 }
+          },
+          "goals": [],
+          "goals_other": {
+            "stack": [ [ [], [] ] ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Proof_end" ],
+          "response": "Qed."
+        }
+      ]
+    },
+    {
+      "name": "inj_add",
+      "consts": [
+        {
+          "name": "inj_succ",
+          "of_type": "forall p:Ind(Corelib.Numbers.BinNums.positive,0),\n (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n  (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n   (Cst((Stdlib.PArith.BinPos.Pos.succ,Corelib.BinNums.PosDef.Pos.succ)) #1))\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n    #1)))"
+        }
+      ],
+      "responses": [
+        {
+          "text_range": {
+            "start": { "line": 37, "character": 0 },
+            "end": { "line": 37, "character": 6 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "Ind(Corelib.Numbers.BinNums.positive,0)"
+                },
+                {
+                  "names": [ "q" ],
+                  "of_type": "Ind(Corelib.Numbers.BinNums.positive,0)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n  (Cst((Stdlib.PArith.BinPos.Pos.add,Corelib.BinNums.PosDef.Pos.add)) p q))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n   p)\n  (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n   q)))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Proof_start" ],
+          "response": "Proof."
+        },
+        {
+          "text_range": {
+            "start": { "line": 38, "character": 0 },
+            "end": { "line": 38, "character": 9 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "Ind(Corelib.Numbers.BinNums.positive,0)"
+                },
+                {
+                  "names": [ "q" ],
+                  "of_type": "Ind(Corelib.Numbers.BinNums.positive,0)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n  (Cst((Stdlib.PArith.BinPos.Pos.add,Corelib.BinNums.PosDef.Pos.add)) p q))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n   p)\n  (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n   q)))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "revert q."
+        },
+        {
+          "text_range": {
+            "start": { "line": 39, "character": 0 },
+            "end": { "line": 39, "character": 50 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "Ind(Corelib.Numbers.BinNums.positive,0)"
+                }
+              ],
+              "of_type": "forall q:Ind(Corelib.Numbers.BinNums.positive,0),\n (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n  (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n   (Cst((Stdlib.PArith.BinPos.Pos.add,Corelib.BinNums.PosDef.Pos.add)) p #1))\n  (Cst((Corelib.Init.Nat.add))\n   (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n    p)\n   (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n    #1)))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "induction p as [|p IHp] using peano_ind; intros q."
+        },
+        {
+          "text_range": {
+            "start": { "line": 40, "character": 0 },
+            "end": { "line": 40, "character": 1 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "q" ],
+                  "of_type": "Ind(Corelib.Numbers.BinNums.positive,0)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n  (Cst((Stdlib.PArith.BinPos.Pos.add,Corelib.BinNums.PosDef.Pos.add))\n   Constr(Corelib.Numbers.BinNums.positive,0,3) q))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n   Constr(Corelib.Numbers.BinNums.positive,0,3))\n  (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n   q)))"
+            },
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "Ind(Corelib.Numbers.BinNums.positive,0)"
+                },
+                {
+                  "names": [ "IHp" ],
+                  "of_type": "forall q:Ind(Corelib.Numbers.BinNums.positive,0),\n (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n  (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n   (Cst((Stdlib.PArith.BinPos.Pos.add,Corelib.BinNums.PosDef.Pos.add)) p #1))\n  (Cst((Corelib.Init.Nat.add))\n   (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n    p)\n   (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n    #1)))"
+                },
+                {
+                  "names": [ "q" ],
+                  "of_type": "Ind(Corelib.Numbers.BinNums.positive,0)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n  (Cst((Stdlib.PArith.BinPos.Pos.add,Corelib.BinNums.PosDef.Pos.add))\n   (Cst((Stdlib.PArith.BinPos.Pos.succ,Corelib.BinNums.PosDef.Pos.succ)) p)\n   q))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n   (Cst((Stdlib.PArith.BinPos.Pos.succ,Corelib.BinNums.PosDef.Pos.succ)) p))\n  (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n   q)))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Bullet" ],
+          "response": "-"
+        },
+        {
+          "text_range": {
+            "start": { "line": 41, "character": 0 },
+            "end": { "line": 41, "character": 30 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "q" ],
+                  "of_type": "Ind(Corelib.Numbers.BinNums.positive,0)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n  (Cst((Stdlib.PArith.BinPos.Pos.add,Corelib.BinNums.PosDef.Pos.add))\n   Constr(Corelib.Numbers.BinNums.positive,0,3) q))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n   Constr(Corelib.Numbers.BinNums.positive,0,3))\n  (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n   q)))"
+            }
+          ],
+          "goals_other": {
+            "stack": [
+              [
+                [],
+                [
+                  {
+                    "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n  (Cst((Stdlib.PArith.BinPos.Pos.add,Corelib.BinNums.PosDef.Pos.add))\n   (Cst((Stdlib.PArith.BinPos.Pos.succ,Corelib.BinNums.PosDef.Pos.succ)) p)\n   q))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n   (Cst((Stdlib.PArith.BinPos.Pos.succ,Corelib.BinNums.PosDef.Pos.succ)) p))\n  (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n   q)))",
+                    "hyps": [
+                      {
+                        "names": [ "p" ],
+                        "of_type": "Ind(Corelib.Numbers.BinNums.positive,0)"
+                      },
+                      {
+                        "names": [ "IHp" ],
+                        "of_type": "forall q:Ind(Corelib.Numbers.BinNums.positive,0),\n (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n  (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n   (Cst((Stdlib.PArith.BinPos.Pos.add,Corelib.BinNums.PosDef.Pos.add)) p #1))\n  (Cst((Corelib.Init.Nat.add))\n   (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n    p)\n   (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n    #1)))"
+                      },
+                      {
+                        "names": [ "q" ],
+                        "of_type": "Ind(Corelib.Numbers.BinNums.positive,0)"
+                      }
+                    ]
+                  }
+                ]
+              ]
+            ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Tactic" ],
+          "response": "now rewrite add_1_l, inj_succ."
+        },
+        {
+          "text_range": {
+            "start": { "line": 42, "character": 0 },
+            "end": { "line": 42, "character": 1 }
+          },
+          "goals": [],
+          "goals_other": {
+            "stack": [
+              [
+                [],
+                [
+                  {
+                    "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n  (Cst((Stdlib.PArith.BinPos.Pos.add,Corelib.BinNums.PosDef.Pos.add))\n   (Cst((Stdlib.PArith.BinPos.Pos.succ,Corelib.BinNums.PosDef.Pos.succ)) p)\n   q))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n   (Cst((Stdlib.PArith.BinPos.Pos.succ,Corelib.BinNums.PosDef.Pos.succ)) p))\n  (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n   q)))",
+                    "hyps": [
+                      {
+                        "names": [ "p" ],
+                        "of_type": "Ind(Corelib.Numbers.BinNums.positive,0)"
+                      },
+                      {
+                        "names": [ "IHp" ],
+                        "of_type": "forall q:Ind(Corelib.Numbers.BinNums.positive,0),\n (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n  (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n   (Cst((Stdlib.PArith.BinPos.Pos.add,Corelib.BinNums.PosDef.Pos.add)) p #1))\n  (Cst((Corelib.Init.Nat.add))\n   (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n    p)\n   (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n    #1)))"
+                      },
+                      {
+                        "names": [ "q" ],
+                        "of_type": "Ind(Corelib.Numbers.BinNums.positive,0)"
+                      }
+                    ]
+                  }
+                ]
+              ]
+            ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Bullet" ],
+          "response": "-"
+        },
+        {
+          "text_range": {
+            "start": { "line": 44, "character": 0 },
+            "end": { "line": 44, "character": 39 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "Ind(Corelib.Numbers.BinNums.positive,0)"
+                },
+                {
+                  "names": [ "IHp" ],
+                  "of_type": "forall q:Ind(Corelib.Numbers.BinNums.positive,0),\n (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n  (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n   (Cst((Stdlib.PArith.BinPos.Pos.add,Corelib.BinNums.PosDef.Pos.add)) p #1))\n  (Cst((Corelib.Init.Nat.add))\n   (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n    p)\n   (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n    #1)))"
+                },
+                {
+                  "names": [ "q" ],
+                  "of_type": "Ind(Corelib.Numbers.BinNums.positive,0)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n  (Cst((Stdlib.PArith.BinPos.Pos.add,Corelib.BinNums.PosDef.Pos.add))\n   (Cst((Stdlib.PArith.BinPos.Pos.succ,Corelib.BinNums.PosDef.Pos.succ)) p)\n   q))\n (Cst((Corelib.Init.Nat.add))\n  (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n   (Cst((Stdlib.PArith.BinPos.Pos.succ,Corelib.BinNums.PosDef.Pos.succ)) p))\n  (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n   q)))"
+            }
+          ],
+          "goals_other": {
+            "stack": [ [ [], [] ] ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Tactic" ],
+          "response": "now rewrite add_succ_l, !inj_succ, IHp."
+        },
+        {
+          "text_range": {
+            "start": { "line": 44, "character": 40 },
+            "end": { "line": 44, "character": 44 }
+          },
+          "goals": [],
+          "goals_other": {
+            "stack": [ [ [], [] ] ],
+            "shelf": [],
+            "given_up": []
+          },
+          "response_type": [ "Proof_end" ],
+          "response": "Qed."
+        }
+      ]
+    },
+    {
+      "name": "inj_mul",
+      "consts": [
+        {
+          "name": "inj_add",
+          "of_type": "forall p:Ind(Corelib.Numbers.BinNums.positive,0),\n forall q:Ind(Corelib.Numbers.BinNums.positive,0),\n  (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n   (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n    (Cst((Stdlib.PArith.BinPos.Pos.add,Corelib.BinNums.PosDef.Pos.add)) #2\n     #1))\n   (Cst((Corelib.Init.Nat.add))\n    (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n     #2)\n    (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n     #1)))"
+        },
+        {
+          "name": "inj_succ",
+          "of_type": "forall p:Ind(Corelib.Numbers.BinNums.positive,0),\n (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n  (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n   (Cst((Stdlib.PArith.BinPos.Pos.succ,Corelib.BinNums.PosDef.Pos.succ)) #1))\n  (Constr(Corelib.Init.Datatypes.nat,0,2)\n   (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n    #1)))"
+        }
+      ],
+      "responses": [
+        {
+          "text_range": {
+            "start": { "line": 44, "character": 105 },
+            "end": { "line": 44, "character": 111 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "Ind(Corelib.Numbers.BinNums.positive,0)"
+                },
+                {
+                  "names": [ "q" ],
+                  "of_type": "Ind(Corelib.Numbers.BinNums.positive,0)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n  (Cst((Stdlib.PArith.BinPos.Pos.mul,Corelib.BinNums.PosDef.Pos.mul)) p q))\n (Cst((Corelib.Init.Nat.mul))\n  (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n   p)\n  (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n   q)))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Proof_start" ],
+          "response": "Proof."
+        },
+        {
+          "text_range": {
+            "start": { "line": 44, "character": 112 },
+            "end": { "line": 44, "character": 121 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "Ind(Corelib.Numbers.BinNums.positive,0)"
+                },
+                {
+                  "names": [ "q" ],
+                  "of_type": "Ind(Corelib.Numbers.BinNums.positive,0)"
+                }
+              ],
+              "of_type": "(Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n  (Cst((Stdlib.PArith.BinPos.Pos.mul,Corelib.BinNums.PosDef.Pos.mul)) p q))\n (Cst((Corelib.Init.Nat.mul))\n  (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n   p)\n  (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n   q)))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Tactic" ],
+          "response": "revert q."
+        },
+        {
+          "text_range": {
+            "start": { "line": 44, "character": 121 },
+            "end": { "line": 44, "character": 121 }
+          },
+          "goals": [
+            {
+              "hyps": [
+                {
+                  "names": [ "p" ],
+                  "of_type": "Ind(Corelib.Numbers.BinNums.positive,0)"
+                }
+              ],
+              "of_type": "forall q:Ind(Corelib.Numbers.BinNums.positive,0),\n (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0)\n  (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n   (Cst((Stdlib.PArith.BinPos.Pos.mul,Corelib.BinNums.PosDef.Pos.mul)) p #1))\n  (Cst((Corelib.Init.Nat.mul))\n   (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n    p)\n   (Cst((Stdlib.PArith.BinPos.Pos.to_nat,Corelib.BinNums.PosDef.Pos.to_nat))\n    #1)))"
+            }
+          ],
+          "goals_other": { "stack": [], "shelf": [], "given_up": [] },
+          "response_type": [ "Empty" ],
+          "response": ""
+        }
+      ]
+    }
+  ]
+}

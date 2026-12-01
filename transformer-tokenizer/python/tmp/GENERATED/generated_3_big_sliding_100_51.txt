@@ -1,0 +1,18 @@
+beam: [rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x)) (S (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) Constr(Corelib.Init.Datatypes.nat,0,1))) (Cst((Stdlib.Arith.Nat.add,Corelib.Init.Nat.add)) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x)) (S (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) Constr(Corelib.Init.Datatypes.nat,0,1))) (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) y (Constr(Corelib,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x)) (S (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) Constr(Corelib.Init.Datatypes.nat,0,1))) (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Nat.add)) y (Cst((Corelib.Init.Nat.add)) (Constr(Corelib,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x)) (S (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) Constr(Corelib.Init.Datatypes.nat,0,1))) (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.mul)) y (Constr(Corelib,
+]
+topk: [rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+]
+topp: [rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+]

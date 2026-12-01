@@ -1,0 +1,5 @@
+proof_reward: 1000
+subproof_reward: 200
+progress_reward: -1
+error_reward: -1000
+proof_admitted_reward: 100

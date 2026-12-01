@@ -1,0 +1,8 @@
+{
+  "range": {
+    "start": { "line": 103, "character": 0 },
+    "end": { "line": 103, "character": 3 }
+  },
+  "severity": 1,
+  "message": "Syntax error: illegal begin of vernac."
+}

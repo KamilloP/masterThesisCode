@@ -1,0 +1,18 @@
+beam: [now rewrite Nat.add_add_r y x y x y x)); split; rewrite add_add_add_mn2; destruct (Constr(Corelib.Init.Datatypes.le,0) (Constr(Corelib.Init.Datatypes.nat,0,2) n) (Constr(Corelib.Init.Datatypes.nat,0,2) now rewrite <- Nat.Nat.even,Corelib.Init.Nat.even)) (Constr(Corelib.Init.Datatypes.nat,0,2) n) (Constr,
+now rewrite Nat.add_add_r y x y x y x)); split; rewrite add_sub_add_mn2; destruct (Constr(Corelib.Init.Datatypes.le,0) (Constr(Corelib.Init.Datatypes.nat,0,2) n) (Constr(Corelib.Init.Datatypes.nat,0,2) now rewrite <- Nat.Nat.even,Corelib.Init.Nat.even)) (Constr(Corelib.Init.Datatypes.nat,0,2) n) (Constr,
+now rewrite Nat.add_add_r y x y x y x)); split; rewrite add_add_add_mn2; destruct (Constr(Corelib.Init.Datatypes.le,0) (Constr(Corelib.Init.Datatypes.nat,0,2) n) (Constr(Corelib.Init.Datatypes.nat,0,2) now rewrite <- add_l.even,Corelib.Init.Nat.even)) (Constr(Corelib.Init.Datatypes.nat,0,2) n) (Constr,
+now rewrite Nat.add_add_r y x y x y x)); split; rewrite add_add_add_mn2; destruct (Constr(Corelib.Init.Datatypes.le,0) (Constr(Corelib.Init.Datatypes.nat,0,2) n) (Constr(Corelib.Init.Datatypes.nat,0,2) now rewrite <- Nat.Nat.even,Corelib.Init.Nat.even)) (Constr(Corelib.Init.Datatypes.nat,0,2) n)) n),
+now rewrite Nat.add_add_r y x y x y x)); split; rewrite add_add_add_mn2; destruct (Constr(Corelib.Init.Datatypes.le,0) (Constr(Corelib.Init.Datatypes.nat,0,2) n) (Constr(Corelib.Init.Datatypes.nat,0,2) now rewrite <- Nat.Nat.even,Corelib.Init.Nat.even)) (Constr(Corelib.Init.Datatypes.nat,0,2) n)) n)),
+]
+topk: [now rewrite Nat.add_sub_r y x y x y)); apply Nat. <RESPONSE_3>,
+now rewrite Nat.add_alt_S m) by apply <HYP_3> <HYP_1> <STATE_PROOF_COMPLETE> <RESPONSE_2> Defined. <RESPONSE_3>,
+now rewrite Nat.add_iter_of_r, <- add_r, <- IHn.Init. <RESPONSE_3>,
+now rewrite Nat.add_succ_m. <RESPONSE_3>,
+now rewriteassoc.mul_assoc; rewrite <- add_1]; [= ->].le_diag_add_r. intros [reflexivity|].subst; apply Nat. <RESPONSE_3>,
+]
+topp: [now rewrite Nat.add_add_r y x y x y x)); split; rewrite add_add_add_mn2; destruct (Constr(Corelib.Init.Datatypes.le,0) (Constr(Corelib.Init.Datatypes.nat,0,2) n) (Constr(Corelib.Init.Datatypes.nat,0,2) now rewrite <- add_l.even,Corelib.Init.Nat.even)) (Constr(Corelib.Init.Datatypes.nat,0,2) n) (Constr,
+now rewrite Nat.add_add_r y x y x y x)); split; rewrite add_add_add_comm, <- Nat. <RESPONSE_3>,
+now rewrite Nat.add_add_r y x y x y x)); split; rewrite add_add_add_mn2; destruct (Constr(Corelib.Init.Datatypes.le,0) (Constr(Corelib.Init.Datatypes.nat,0,2) n) (Constr(Corelib.Init.Datatypes.nat,0,2) now rewrite <- add_l.even,Corelib.Init.Nat.even)) (Constr(Corelib.Init.Datatypes.nat,0,2) n) (Constr,
+now rewrite Nat.add_add_r y x y x y x)); split; rewrite add_add_add_mn2; destruct (Constr(Corelib.Init.Datatypes.le,0) (Constr(Corelib.Init.Datatypes.nat,0,2) n) (Constr(Corelib.Init.Datatypes.nat,0,2) now rewrite <- add_l.even,Corelib.Init.Nat.even)) (Constr(Corelib.Init.Datatypes.nat,0,2) n) (Constr,
+now rewrite Nat.add_add_r y x y x y x)); split; rewrite add_add_add_mn2; destruct (Constr(Corelib.Init.Datatypes.le,0) (Constr(Corelib.Init.Datatypes.nat,0,2) n) (Constr(Corelib.Init.Datatypes.nat,0,2) now rewrite <- add_l.even,Corelib.Init.Nat.even)) (Constr(Corelib.Init.Datatypes.nat,0,2) n) (Constr,
+]

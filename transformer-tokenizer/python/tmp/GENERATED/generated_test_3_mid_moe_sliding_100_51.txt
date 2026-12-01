@@ -1,0 +1,36 @@
+beam: [rewrite <-Nat.lt_add_r. <RESPONSE_3>,
+rewrite <-Nat.lt_lt_r. <RESPONSE_3>,
+rewrite <-Nat.lt_le_r. <RESPONSE_3>,
+rewrite add_succ_r, <- IHn]; + eag, <-(Nat.add_lt_iff. <RESPONSE_3>,
+rewrite add_succ_r, <- IHn]; + <RESPONSE_3>,
+]
+topk: [rewrite <-Nat.nle_add_r. <RESPONSE_3>,
+rewrite <- p q))). <RESPONSE_3>,
+rewrite <- ? even_r, <- H'). <RESPONSE_3>,
+rewrite <-Nat.lt_le_r. <RESPONSE_3>,
+rewrite <-Nat.lt_add_r. <RESPONSE_3>,
+]
+topp: [rewrite <-Nat.lt_add_r. <RESPONSE_3>,
+rewrite <-Nat.lt_add_r. <RESPONSE_3>,
+rewrite <-Nat.lt_add_r. <RESPONSE_3>,
+rewrite <-Nat.lt_add_r. <RESPONSE_3>,
+rewrite <-Nat.lt_add_r. <RESPONSE_3>,
+]
+beam: [rewrite <-Nat.lt_add_r. <RESPONSE_3>,
+rewrite <-Nat.lt_lt_r. <RESPONSE_3>,
+rewrite <-Nat.lt_le_r. <RESPONSE_3>,
+rewrite add_succ_r, <- IHn]; + eag, <-(Nat.add_lt_iff. <RESPONSE_3>,
+rewrite add_succ_r, <- IHn]; + <RESPONSE_3>,
+]
+topk: [rewrite <-Nat.nle_add_r. <RESPONSE_3>,
+rewrite <- p q))). <RESPONSE_3>,
+rewrite <- ? even_r, <- H'). <RESPONSE_3>,
+rewrite <-Nat.lt_le_r. <RESPONSE_3>,
+rewrite <-Nat.lt_add_r. <RESPONSE_3>,
+]
+topp: [rewrite <-Nat.lt_add_r. <RESPONSE_3>,
+rewrite <-Nat.lt_add_r. <RESPONSE_3>,
+rewrite <-Nat.lt_add_r. <RESPONSE_3>,
+rewrite <-Nat.lt_add_r. <RESPONSE_3>,
+rewrite <-Nat.lt_add_r. <RESPONSE_3>,
+]

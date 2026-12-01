@@ -1,0 +1,18 @@
+beam: [now rewrite add_succ_r, Nat.add_succ_r, Nat.add_comm. <RESPONSE_3>,
+now rewrite add_succ_r. <RESPONSE_3>,
+now rewrite add_succ_r, Nat.add_succ_r. <RESPONSE_3>,
+now rewrite add_succ_r, Nat.add_succ_r, Nat.add_succ_l. <RESPONSE_3>,
+lia. <RESPONSE_3>,
+]
+topk: [lia. <RESPONSE_3>,
+now rewrite exists (proj1 (_aux_ cbn; unfold p2, Nat. <RESPONSE_3>,
+rewrite <- (Nat.add_1_r x), <- (Nat.add_1_r x). <RESPONSE_3>,
+specialize (IHm5 start + length s) (Cst((out.list_nat)) A)) l (Cst((out.to_nat)) A z) (Cst((out.Nat.add,Stdlib.Arith.PeanoNat.Nat.add,Corelib.Init.Nat.add)) (Cst((out.to_nat)) a) (Cst((out.to_nat)) l))) (Constr(Corelib,
++ <RESPONSE_3>,
+]
+topp: [lia. <RESPONSE_3>,
+lia. <RESPONSE_3>,
+lia. <RESPONSE_3>,
+lia. <RESPONSE_3>,
+lia. <RESPONSE_3>,
+]

@@ -1,0 +1,36 @@
+beam: [Proof. <RESPONSE_3>,
+symmetry. <RESPONSE_3>,
+apply <RESPONSE_2> <RESPONSE_3>,
+apply <RESPONSE_2> apply <RESPONSE_3>,
+symmetry. <CONST_2> forall m; auto. <RESPONSE_3>,
+]
+topk: [Proof. <CONST_2> forall n <RESPONSE_3>,
+Proof. <RESPONSE_3>,
+Proof. <RESPONSE_3>,
+rewrite <RESPONSE_3>,
+Proof. <RESPONSE_3>,
+]
+topp: [Proof. <RESPONSE_3>,
+Proof. <RESPONSE_3>,
+Proof. <RESPONSE_3>,
+Proof. <RESPONSE_3>,
+Proof. <RESPONSE_3>,
+]
+beam: [Proof. <RESPONSE_3>,
+symmetry. <RESPONSE_3>,
+apply <RESPONSE_2> <RESPONSE_3>,
+apply <RESPONSE_2> apply <RESPONSE_3>,
+symmetry. <CONST_2> forall m; auto. <RESPONSE_3>,
+]
+topk: [Proof. <CONST_2> forall n <RESPONSE_3>,
+Proof. <RESPONSE_3>,
+Proof. <RESPONSE_3>,
+rewrite <RESPONSE_3>,
+Proof. <RESPONSE_3>,
+]
+topp: [Proof. <RESPONSE_3>,
+Proof. <RESPONSE_3>,
+Proof. <RESPONSE_3>,
+Proof. <RESPONSE_3>,
+Proof. <RESPONSE_3>,
+]

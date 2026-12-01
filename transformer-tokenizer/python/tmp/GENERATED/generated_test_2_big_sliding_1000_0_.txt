@@ -1,0 +1,36 @@
+beam: [Qed. <RESPONSE_3>,
+symmetry. <RESPONSE_3>,
+apply <RESPONSE_3>,
+<RESPONSE_3>,
+symmetry_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff,
+]
+topk: [<RESPONSE_3>,
+<RESPONSE_3>,
+apply <RESPONSE_3>,
+<RESPONSE_3>,
+<RESPONSE_3>,
+]
+topp: [<RESPONSE_3>,
+<RESPONSE_3>,
+<RESPONSE_3>,
+<RESPONSE_3>,
+<RESPONSE_3>,
+]
+beam: [Qed. <RESPONSE_3>,
+symmetry. <RESPONSE_3>,
+apply <RESPONSE_3>,
+<RESPONSE_3>,
+symmetry_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff,
+]
+topk: [<RESPONSE_3>,
+<RESPONSE_3>,
+apply <RESPONSE_3>,
+<RESPONSE_3>,
+<RESPONSE_3>,
+]
+topp: [<RESPONSE_3>,
+<RESPONSE_3>,
+<RESPONSE_3>,
+<RESPONSE_3>,
+<RESPONSE_3>,
+]

@@ -1,0 +1,18 @@
+beam: [now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_0_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.mul)) (Cst((Corelib.Init.mul,Corelib.Init.Init.Init.add)) (Cst((,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.mul)) (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.add)) (Cst,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.mul)) (Constr(Corelib.Init.Datatypes.nat,0,2) Constr(Corelib.Init.add)) (Cst((,
+]
+topk: [now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now f_S x as [|x]; simpl + 1); rewrite Nat.le_Nat.add)) (Cst((Corelib.Init.Nat.div2)) (Cst((Corelib.Init.Nat.add)) a (Cst((out.Nat.add)) y x:Ind(Nat.add)) (Constr(Nat.add)) (S.equal; [reflexivity|].add)) (Constr(Corelib.Init.Datatypes.nat,0,2) (Ind(,
+now rewrite Nat.add_assoc, <-Nat.add_add_1 mul_nat,0) (S x EQ, !Nat.Init.Datatypes.nat,0) (Constr(Nat.modulo)) (Constr(Nat.Init.Datatypes.nat,0) (Cst((Corelib.Init.nat,0,2) (Cst((Corelib.Init.nat,0,2) k; [reflexivity|H].add,Corelib.Init.Nat.add)) <HYP_3> <HYP_1> q))) (Ind,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. !Nat.add_ag_1_assoc.iter_add)) (Cst((out.Init.Nat.mul)) (Cst((Corelib.Init.Init.nat,0,2) Constr(Corelib.Init.Datatypes.nat,0) (double_equal) as [|x <RESPONSE_3>,
+now rewrite Nat.add_assoc; reflexivity.Datatypes. <RESPONSE_3>,
+]
+topp: [now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+]

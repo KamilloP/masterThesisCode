@@ -1,0 +1,36 @@
+beam: [now rewrite <- Nat.add_add_r. <RESPONSE_3>,
+now rewrite <- Nat.add_r. <RESPONSE_3>,
+now rewrite <- Nat.add_antisymmono; assumption. <RESPONSE_3>,
+now rewrite <- Nat.add_spec. <RESPONSE_3>,
+now rewrite <- Nat.add_antisymmono; trivial. <RESPONSE_3>,
+]
+topk: [now rewrite <- EQ Odd_succ_r. <RESPONSE_3>,
+unfold / (; apply H. <RESPONSE_3>,
+now apply (HPn'. <RESPONSE_3>,
+now rewrite <- Nat.add_add_r. <RESPONSE_3>,
+now rewrite <- Nat.add_add_r. <RESPONSE_3>,
+]
+topp: [now rewrite <- Nat.add_add_r. <RESPONSE_3>,
+now rewrite <- Nat.add_add_r. <RESPONSE_3>,
+now rewrite <- Nat.add_add_r. <RESPONSE_3>,
+now rewrite <- Nat.add_add_r. <RESPONSE_3>,
+now rewrite <- Nat.add_add_r. <RESPONSE_3>,
+]
+beam: [now rewrite <- Nat.add_add_r. <RESPONSE_3>,
+now rewrite <- Nat.add_r. <RESPONSE_3>,
+now rewrite <- Nat.add_antisymmono; assumption. <RESPONSE_3>,
+now rewrite <- Nat.add_spec. <RESPONSE_3>,
+now rewrite <- Nat.add_antisymmono; trivial. <RESPONSE_3>,
+]
+topk: [now rewrite <- EQ Odd_succ_r. <RESPONSE_3>,
+unfold / (; apply H. <RESPONSE_3>,
+now apply (HPn'. <RESPONSE_3>,
+now rewrite <- Nat.add_add_r. <RESPONSE_3>,
+now rewrite <- Nat.add_add_r. <RESPONSE_3>,
+]
+topp: [now rewrite <- Nat.add_add_r. <RESPONSE_3>,
+now rewrite <- Nat.add_add_r. <RESPONSE_3>,
+now rewrite <- Nat.add_add_r. <RESPONSE_3>,
+now rewrite <- Nat.add_add_r. <RESPONSE_3>,
+now rewrite <- Nat.add_add_r. <RESPONSE_3>,
+]

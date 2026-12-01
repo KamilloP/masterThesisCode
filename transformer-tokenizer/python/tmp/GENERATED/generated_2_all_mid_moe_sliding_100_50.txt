@@ -1,0 +1,18 @@
+beam: [now rewrite plus_n_Sm,  ⁇ .add_opp_diag_l. <RESPONSE_3>,
+now rewrite plus_n_Sm. <RESPONSE_3>,
+now rewriteNat.add_assoc, Nat.add_assoc. <RESPONSE_3>,
+now rewrite skipn_app. <RESPONSE_3>,
+now rewrite skipn_all_iff,  ⁇ .add_opp_. <RESPONSE_3>,
+]
+topk: [now rewrite prem_n_Sm,  ⁇ .add_opp_diag_l. <RESPONSE_3>,
+now rewriteNat.add_assoc, Nat.add_assoc. <RESPONSE_3>,
+now rewrite plus_n_Sm. <RESPONSE_3>,
+now rewrite plus_n_Sm,  ⁇ .add_opp_diag, Nat.add_assoc. <RESPONSE_3>,
+now rewrite plus_n_Sm,  ⁇ .add_opp_diag_l. <RESPONSE_3>,
+]
+topp: [now rewrite plus_n_Sm. <RESPONSE_3>,
+now rewrite plus_n_Sm. <RESPONSE_3>,
+now rewrite plus_n_Sm. <RESPONSE_3>,
+now rewrite plus_n_Sm. <RESPONSE_3>,
+now rewrite plus_n_Sm. <RESPONSE_3>,
+]

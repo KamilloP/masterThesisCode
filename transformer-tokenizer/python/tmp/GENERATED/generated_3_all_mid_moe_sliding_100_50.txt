@@ -1,0 +1,18 @@
+beam: [+ <RESPONSE_3>,
+rewrite UIP_succ_succ, length_skipn; auto. <RESPONSE_3>,
+rewrite UIP_succ_succ, length_skipn; [reflexivity|]. <RESPONSE_3>,
+rewrite UIP_succ_succ, length_skipn; trivial. <RESPONSE_3>,
+rewrite UIP_succ_succ, length_seq. <RESPONSE_3>,
+]
+topk: [+ <RESPONSE_3>,
+rewrite IHx; [ | subst; auto. <RESPONSE_3>,
++ <RESPONSE_3>,
++ <RESPONSE_3>,
++ <RESPONSE_3>,
+]
+topp: [+ <RESPONSE_3>,
++ <RESPONSE_3>,
++ <RESPONSE_3>,
++ <RESPONSE_3>,
++ <RESPONSE_3>,
+]

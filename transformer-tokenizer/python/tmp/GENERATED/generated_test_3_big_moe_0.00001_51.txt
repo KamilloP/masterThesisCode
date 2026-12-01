@@ -1,0 +1,36 @@
+beam: [- sub_spec a b).Datatypes.le_ry. <RESPONSE_3>,
+- sub_succ_spec; auto.Datatypes. <RESPONSE_3>,
+- EQ, add_spec; auto.Datatypes. <RESPONSE_3>,
+- sub_spec a b).Datatypes. <RESPONSE_3>,
+- sub_spec a b).Datatypes.le_ry.add_r, <- HO. <RESPONSE_3>,
+]
+topk: [- inversion_spec a. <RESPONSE_3>,
+- * <RESPONSE_1> <STATE_IN_PROGRESS> <STATE_IN_PROGRESS> <GOAL_2> forall n !add_assoc. <RESPONSE_3>,
+- sub_succ_nat_succ,HE Hverag_r, <- HO))).Datatypes. <RESPONSE_3>,
+simpl.sub_1 (Hu').Datatypes. <RESPONSE_3>,
+ection 1; apply Nat.Datatypes.nate (HO. <RESPONSE_3>,
+]
+topp: [- sub_succ_spec; auto.Datatypes. <RESPONSE_3>,
+- mul_succ_spec; auto.Datatypes. <RESPONSE_3>,
+- sub_succ_spec; auto.Datatypes. <RESPONSE_3>,
+- sub_succ_add_succ_succ_ry. <RESPONSE_3>,
+- mul_succ_add_mono_ry. <RESPONSE_3>,
+]
+beam: [- sub_spec a b).Datatypes.le_ry. <RESPONSE_3>,
+- sub_succ_spec; auto.Datatypes. <RESPONSE_3>,
+- EQ, add_spec; auto.Datatypes. <RESPONSE_3>,
+- sub_spec a b).Datatypes. <RESPONSE_3>,
+- sub_spec a b).Datatypes.le_ry.add_r, <- HO. <RESPONSE_3>,
+]
+topk: [- inversion_spec a. <RESPONSE_3>,
+- * <RESPONSE_1> <STATE_IN_PROGRESS> <STATE_IN_PROGRESS> <GOAL_2> forall n !add_assoc. <RESPONSE_3>,
+- sub_succ_nat_succ,HE Hverag_r, <- HO))).Datatypes. <RESPONSE_3>,
+simpl.sub_1 (Hu').Datatypes. <RESPONSE_3>,
+ection 1; apply Nat.Datatypes.nate (HO. <RESPONSE_3>,
+]
+topp: [- sub_succ_spec; auto.Datatypes. <RESPONSE_3>,
+- mul_succ_spec; auto.Datatypes. <RESPONSE_3>,
+- sub_succ_spec; auto.Datatypes. <RESPONSE_3>,
+- sub_succ_add_succ_succ_ry. <RESPONSE_3>,
+- mul_succ_add_mono_ry. <RESPONSE_3>,
+]

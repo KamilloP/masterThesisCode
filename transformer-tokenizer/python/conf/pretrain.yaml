@@ -1,0 +1,16 @@
+defaults:
+  - model: small
+  - tokenizer: small
+  - wandb: enabled
+
+lr: 0.001
+num_epochs: 10
+# model_path: models/model.npz
+load_model: false
+
+input_folder: datasets/encoded
+
+damping_factor: 0.85
+
+seed: 42
+model_save_freq: 10

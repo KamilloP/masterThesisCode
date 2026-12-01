@@ -1,0 +1,18 @@
+beam: [split; apply (H].add_l. + (Constr(Corelib.Init.Datatypes.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) Constr(Corelib.Init.Datatypes.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) Constr(Corelib.Init.Datatypes.nat,0,1)))) (Constr(Corelib.Init.Datatypes.Init.Datatypes.nat,0) (Constr(Corelib.Init.Datatypes.,
+split; apply (H].add_l. + (Constr(Corelib.Init.Datatypes.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) Constr(Corelib.Init.Datatypes.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) Constr(Corelib.Init.Datatypes.nat,0,1)))) (Constr(Corelib.Init.Datatypes.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,
+split; apply (H].add_l. + (Constr(Corelib.Init.Datatypes.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) Constr(Corelib.Init.Datatypes.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) Constr(Corelib.Init.Datatypes.nat,0,1)))) (Constr(Corelib.Init.Datatypes.Init.Datatypes.nat,0,1) Ind(Corelib.Init.Datatypes.nat,
+split; apply (H].add_l. + (Constr(Corelib.Init.Datatypes.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) Constr(Corelib.Init.Datatypes.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) Constr(Corelib.Init.Datatypes.nat,0,1)))) (Constr(Corelib.Init.Datatypes.Init.Datatypes.nat,0) (Cst((Corelib.Init.Nat.,
+split; apply (H].add_l. + (Constr(Corelib.Init.Datatypes.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) Constr(Corelib.Init.Datatypes.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) Constr(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0) Ind(Corelib.Init.Datatypes.nat,0,1)))) (Constr(Corelib,
+]
+topk: [split.succ_O].Init. <RESPONSE_3>,
+split.1.Nat.div_. <RESPONSE_3>,
+split; apply (H].add_l. + (Cst((out. <RESPONSE_3>,
+do 2 constructor.le_r. <RESPONSE_3>,
+split; apply (H].add_l. + (Constr(Corelib.Init.Datatypes.Init.Datatypes.bool,0,1)))) <HYP_3> <HYP_1> Ha <HYP_2> Ind(Corelib.Init.Datatypes.nat,0) <HYP_3> <GOAL_2> ((Ind(Corelib.Init.Datatypes.nat,0) <HYP_3> <HYP_1> H u' <HYP_2> forall n:Ind(Corelib.Init.Datatypes.nat,0), ((Cst((Corelib.Init.Logic.iff)) Constr(Corelib.Init,
+]
+topp: [split.succ_comm, <-(Corelib.Init.Datatypes. <RESPONSE_3>,
+split.succ_comm, <-(Corelib.Init.Datatypes. <RESPONSE_3>,
+split.succ_comm, <-(Corelib.Init.Datatypes. <RESPONSE_3>,
+split.succ_comm, <-(Corelib.Init.Datatypes. <RESPONSE_3>,
+split.succ_comm, <-(Corelib.Init.Datatypes. <RESPONSE_3>,
+]

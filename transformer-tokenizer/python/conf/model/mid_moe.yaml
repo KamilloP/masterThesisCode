@@ -1,0 +1,20 @@
+n_layers: 6
+hidden_dim: 512
+ff_dim: 1024
+num_heads: 8
+num_kv_heads: 2
+head_dim: 64
+
+use_moe: true
+num_experts: 7
+top_k: 3
+
+use_sliding_window_alternating: false
+window_size: 4
+
+path: models/transformer/model_mid_moe
+device: cuda
+skip_size: 15000
+
+use_flash_attention: true
+use_activation_checkpointing: true

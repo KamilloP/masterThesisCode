@@ -1,0 +1,6 @@
+max_size: 100
+token_choice: greedy
+file: ???
+output_file: ???
+nr_of_generated: 5
+# Other options for token_choice: adv

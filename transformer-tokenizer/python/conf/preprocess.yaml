@@ -1,0 +1,8 @@
+defaults:
+  - tokenizer: small
+
+# input_folder: ../_opam/lib/coq/user-contrib/Stdlib/Arith/
+input_folder: ???
+coq_filename: tmp/out.v
+out_json_folder: ???
+out_encoded_folder: ???

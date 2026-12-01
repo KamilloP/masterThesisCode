@@ -1,0 +1,19 @@
+(library
+ (name serlib_ltac2_ltac1)
+ (public_name coq-lsp.serlib.ltac2_ltac1)
+ (synopsis "Serialization Library for Coq Ltac2_ltac1 Plugin")
+ (preprocess
+  (staged_pps
+   ppx_import
+   ppx_sexp_conv
+   ppx_deriving_yojson
+   ppx_hash
+   ppx_compare))
+ (libraries
+  ; base
+  rocq-runtime.pretyping
+  rocq-runtime.plugins.ltac2
+  rocq-runtime.plugins.ltac2_ltac1
+  sexplib
+  serlib
+  serlib_ltac2))

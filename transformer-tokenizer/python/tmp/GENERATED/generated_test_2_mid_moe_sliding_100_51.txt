@@ -1,0 +1,36 @@
+beam: [+ <RESPONSE_3>,
+now rewrite <- Nat.add_add_r. <RESPONSE_3>,
+now rewrite <- Nat.mul_add_r. <RESPONSE_3>,
+now rewrite <- Nat.add_iff. <RESPONSE_3>,
+now rewrite <- Nat.add_assoc, <- H0 <HYP_3> <HYP_1> IHle]. <RESPONSE_3>,
+]
+topk: [+ <RESPONSE_3>,
+- <RESPONSE_3>,
++ <RESPONSE_3>,
++ <RESPONSE_3>,
+} IHk. <RESPONSE_3>,
+]
+topp: [+ <RESPONSE_3>,
++ <RESPONSE_3>,
++ <RESPONSE_3>,
++ <RESPONSE_3>,
++ <RESPONSE_3>,
+]
+beam: [+ <RESPONSE_3>,
+now rewrite <- Nat.add_add_r. <RESPONSE_3>,
+now rewrite <- Nat.mul_add_r. <RESPONSE_3>,
+now rewrite <- Nat.add_iff. <RESPONSE_3>,
+now rewrite <- Nat.add_assoc, <- H0 <HYP_3> <HYP_1> IHle]. <RESPONSE_3>,
+]
+topk: [+ <RESPONSE_3>,
+- <RESPONSE_3>,
++ <RESPONSE_3>,
++ <RESPONSE_3>,
+} IHk. <RESPONSE_3>,
+]
+topp: [+ <RESPONSE_3>,
++ <RESPONSE_3>,
++ <RESPONSE_3>,
++ <RESPONSE_3>,
++ <RESPONSE_3>,
+]

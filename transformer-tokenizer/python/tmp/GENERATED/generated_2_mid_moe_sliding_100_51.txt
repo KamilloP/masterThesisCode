@@ -1,0 +1,18 @@
+beam: [now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.mul_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_r. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.add_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_comm, <-Nat.add_add_l. <RESPONSE_3>,
+]
+topk: [now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+]
+topp: [now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+]

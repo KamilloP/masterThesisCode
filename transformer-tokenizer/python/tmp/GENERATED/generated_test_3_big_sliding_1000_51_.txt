@@ -1,0 +1,18 @@
+beam: [intro. <RESPONSE_3>,
++ ltof1). <RESPONSE_3>,
+intro. ltof1). <RESPONSE_3>,
+now apply Nat. <RESPONSE_3>,
+apply Nat. <RESPONSE_3>,
+]
+topk: [intro. ltof1 = n <RESPONSE_3>,
++ ltof1 ]. <RESPONSE_3>,
+trans with mul_nat n <RESPONSE_3>,
+apply Nat. <RESPONSE_3>,
++ <RESPONSE_3>,
+]
+topp: [intro. <RESPONSE_3>,
+intro. <RESPONSE_3>,
+intro. <RESPONSE_3>,
+intro. <RESPONSE_3>,
+intro. <RESPONSE_3>,
+]

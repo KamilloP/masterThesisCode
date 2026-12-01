@@ -1,0 +1,13 @@
+defaults:
+  - model: small
+  - tokenizer: small
+  - wandb: enabled
+  - generation: std
+  - rl: ppo
+
+
+# model_path: models/model.npz
+
+encoded_file: ???
+
+coq_filename: tmp/out.v

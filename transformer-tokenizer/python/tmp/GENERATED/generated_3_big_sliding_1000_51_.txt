@@ -1,0 +1,36 @@
+beam: [rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.mul_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x) y <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x <HYP_3> <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x)))) <HYP_3> <RESPONSE_3>,
+]
+topk: [rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+]
+topp: [rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+]
+beam: [rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.mul_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x) y <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x <HYP_3> <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x)))) <HYP_3> <RESPONSE_3>,
+]
+topk: [rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+]
+topp: [rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+]

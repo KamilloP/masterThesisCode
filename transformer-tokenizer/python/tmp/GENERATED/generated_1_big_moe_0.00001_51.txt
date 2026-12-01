@@ -1,0 +1,9 @@
+beam: [Qed. <RESPONSE_3>,
+Qed.nat,0,2) (Sn_mono. <RESPONSE_3>,
+]
+topk: [Qed. <RESPONSE_3>,
+Qed. <RESPONSE_3>,
+]
+topp: [Qed. <RESPONSE_3>,
+Qed. <RESPONSE_3>,
+]

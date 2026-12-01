@@ -1,0 +1,18 @@
+beam: [now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_assoc; apply Nat.add,Corelib.Init.Nat.add)) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) Constr(Corelib.Init.Datatypes.nat,0,1))) (Cst((Stdlib.Arith.PeanoNat.Nat.add,Corelib.Init.Nat.add)) (Constr(Corelib.Init.Datatypes.nat,0,2),
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_assoc; apply Nat.add,Corelib.Init.Nat.add)) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) Constr(Corelib.Init.Datatypes.nat,0,1)))) (Cst((Stdlib.Arith.mul,Corelib.Init.Nat.mul)) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_assoc; apply Nat.add,Corelib.Init.Nat.add)) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) Constr(Corelib.Init.Datatypes.nat,0,1)))) (Cst((Corelib.Init.Datatypes.add)) (Cst((Corelib.Init.Nat.add)) y (Constr(Corelib.Init.Datatypes,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_assoc; apply Nat.add,Corelib.Init.Nat.add)) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) Constr(Corelib.Init.Datatypes.nat,0,1)))) (Cst((Stdlib.Arith.mul,Corelib.Init.Nat.mul)) (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((,
+]
+topk: [now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+]
+topp: [now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+]

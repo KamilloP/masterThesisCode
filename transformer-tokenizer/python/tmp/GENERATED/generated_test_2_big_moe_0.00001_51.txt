@@ -1,0 +1,36 @@
+beam: [<RESPONSE_3>,
+reflexivity.lear Hn_r. <RESPONSE_3>,
+reflexivity.lear Hn_sub_eq, <- * <RESPONSE_1> <STATE_PROOF_COMPLETE> <RESPONSE_2> - <RESPONSE_3>,
+simpl.lear Hn. <RESPONSE_3>,
+reflexivity.lear Hn_sub_eq by. <RESPONSE_3>,
+]
+topk: [<RESPONSE_3>,
+<RESPONSE_3>,
+reflexivity.lear Hneq by. <RESPONSE_3>,
+<RESPONSE_3>,
+simpl.lear Hn Hn_r. <RESPONSE_3>,
+]
+topp: [<RESPONSE_3>,
+<RESPONSE_3>,
+<RESPONSE_3>,
+<RESPONSE_3>,
+<RESPONSE_3>,
+]
+beam: [<RESPONSE_3>,
+reflexivity.lear Hn_r. <RESPONSE_3>,
+reflexivity.lear Hn_sub_eq, <- * <RESPONSE_1> <STATE_PROOF_COMPLETE> <RESPONSE_2> - <RESPONSE_3>,
+simpl.lear Hn. <RESPONSE_3>,
+reflexivity.lear Hn_sub_eq by. <RESPONSE_3>,
+]
+topk: [<RESPONSE_3>,
+<RESPONSE_3>,
+reflexivity.lear Hneq by. <RESPONSE_3>,
+<RESPONSE_3>,
+simpl.lear Hn Hn_r. <RESPONSE_3>,
+]
+topp: [<RESPONSE_3>,
+<RESPONSE_3>,
+<RESPONSE_3>,
+<RESPONSE_3>,
+<RESPONSE_3>,
+]

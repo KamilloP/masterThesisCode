@@ -1,0 +1,18 @@
+beam: [destruct p; [ (now destruct H) || (now rewrite Pos.iter_swap_gen _ _ _) || intros _; lia). <RESPONSE_3>,
+destruct p; [ (now destruct H) || (now rewrite Pos.iter_swap_gen _ _ _) || (now rewrite Pos.iter_succ_r) in *; lia). <RESPONSE_3>,
+destruct p; [ (now destruct H) || (now rewrite Pos.iter_swap_gen _ _ _) || (now rewrite Pos.iter_opp_succ) || ( reflexivity) || (now rewrite H). <RESPONSE_3>,
+exact (N.pow_1_r x). <RESPONSE_3>,
+destruct p; [ (now destruct H) || (now rewrite Pos.iter_swap_gen _ _ _) || (now rewrite Pos.iter_opp_succ) || ( reflexivity) || (now rewrite Heq (pos.pos_add_l _ _)). <RESPONSE_3>,
+]
+topk: [destruct p; [ (now destruct H) || (intros; auto unfold easy). <RESPONSE_3>,
+simpl. <RESPONSE_3>,
+destruct p; [now destruct H || unfold exfalso; now case Pos..div_unique_opp. <RESPONSE_3>,
+destruct p; [ (now destruct H) || (left; now f_equal). <RESPONSE_3>,
+simpl. <RESPONSE_3>,
+]
+topp: [destruct p; [now destruct H || now destruct Hall as ([tr,H) | (Hn,H). <RESPONSE_3>,
+destruct p; [now destruct H || now destruct Hall as (Hr,H). <RESPONSE_3>,
+destruct p; [now destruct H || now destruct Hall as ([tr,H) | (Hn,H). <RESPONSE_3>,
+destruct p; [now destruct H || now destruct Hall as (Hr,H). <RESPONSE_3>,
+destruct p; [now destruct H || now destruct Hall as (Hr,H). <RESPONSE_3>,
+]

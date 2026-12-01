@@ -1,0 +1,57 @@
+_build
+_opam
+.merlin
+*.install
+.git-ps
+
+*.cache
+
+.direnv
+
+# Nix
+result
+nix/profiles/
+
+# examples config, ignore for now
+examples/.vscode
+
+# Related to the JS build and testing
+/lsp-server/jsoo/coq-fs-core.js
+/lsp-server/jsoo/coq_lsp_worker.bc.cjs
+/.vscode-test-web/
+
+__pycache__
+.venv
+
+# python/tests
+# python/tmp
+python/models/transformer/legacy
+python/src/utils.egg-info
+python/outputs
+python/wandb/
+python/tests/tmp/cantorArith
+python/tests/tmp/baseArith
+python/tests/tmp/out
+python/tmp/Stdlib
+
+python/tmp/QArith
+python/tmp/QArith_simple
+python/tmp/PArith
+python/models/transformer/
+python/datasets/all/
+python/datasets/arith/
+python/datasets/json/logs/
+
+# From 16 November
+python/datasets/old/
+python/datasets/qarith/
+python/datasets/parith/
+python/tmp/PArith_fixed2
+python/tmp/lul
+python/tmp/Generated_old
+python/tmp/generated
+python/tmp/old
+python/temp_run_coq.py
+python/test_loss.py.save
+python/generate_old.py
+

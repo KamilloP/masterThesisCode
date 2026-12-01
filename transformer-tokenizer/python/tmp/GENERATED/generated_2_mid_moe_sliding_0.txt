@@ -1,0 +1,18 @@
+beam: [Proof. <RESPONSE_3>,
+<RESPONSE_2> Proof. <RESPONSE_3>,
+apply Nat. <RESPONSE_3>,
+apply Proof. <RESPONSE_3>,
+<RESPONSE_2> Proof. Qed. <RESPONSE_3>,
+]
+topk: [Proof. Proof.Peano. <RESPONSE_3>,
+<RESPONSE_2> apply -> ( <RESPONSE_3>,
+apply Proof. <RESPONSE_3>,
+symm_dec.Init.nat_add_le. <RESPONSE_2> apply Nat. Proof. <RESPONSE_3>,
+intros <RESPONSE_2> <RESPONSE_3>,
+]
+topp: [Proof. <RESPONSE_3>,
+Proof. <RESPONSE_3>,
+Proof. <RESPONSE_3>,
+Proof. <RESPONSE_3>,
+Proof. <RESPONSE_3>,
+]

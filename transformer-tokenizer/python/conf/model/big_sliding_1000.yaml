@@ -1,0 +1,20 @@
+n_layers: 6
+hidden_dim: 1024
+ff_dim: 2048
+num_heads: 8
+num_kv_heads: 2
+head_dim: 128
+
+use_moe: false
+num_experts: 4
+top_k: 2
+
+use_sliding_window_alternating: true
+window_size: 1000
+
+path: models/transformer/model_big_sliding_1000
+device: cuda
+skip_size: 15000
+
+use_flash_attention: true
+use_activation_checkpointing: true

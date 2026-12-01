@@ -1,0 +1,18 @@
+beam: [Proof. <RESPONSE_3>,
+apply Proof. <RESPONSE_3>,
+symmetry. <RESPONSE_3>,
+apply <RESPONSE_3>,
+symmetry_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff_iff,
+]
+topk: [Proof. bool | cbn. <RESPONSE_3>,
+apply nat_lt_nat_nat; induction_lt_iff. <RESPONSE_3>,
+apply exact <RESPONSE_3>,
+Proof. <RESPONSE_3>,
+apply exact; <RESPONSE_3>,
+]
+topp: [Proof. <RESPONSE_3>,
+Proof. <RESPONSE_3>,
+Proof. <RESPONSE_3>,
+Proof. <RESPONSE_3>,
+Proof. <RESPONSE_3>,
+]

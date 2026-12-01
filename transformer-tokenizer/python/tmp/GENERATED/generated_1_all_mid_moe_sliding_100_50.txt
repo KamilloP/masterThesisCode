@@ -1,0 +1,18 @@
+beam: [Qed. <RESPONSE_3>,
+Qed. <RESPONSE_1> <STATE_IN_PROGRESS> <GOAL_1> <HYP_1> x <HYP_2> Ind(Corelib.Init.Datatypes.nat,0) <HYP_3> <HYP_1> y <HYP_2> Ind(Corelib.Init.Datatypes.nat,0) <HYP_3> <HYP_1> H <HYP_2> (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0) (Cst((Corelib.Init.Datatypes.length)) A (Cst((Corelib.Lists.ListDef.seq,
+Qed. <RESPONSE_1> <STATE_IN_PROGRESS> <GOAL_1> <HYP_1> x <HYP_2> Ind(Corelib.Init.Datatypes.nat,0) <HYP_3> <HYP_1> y <HYP_2> Ind(Corelib.Init.Datatypes.nat,0) <HYP_3> <HYP_1> y <HYP_2> Ind(Corelib.Init.Datatypes.nat,0) <HYP_3> <HYP_1> H <HYP_2> (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0) (Cst((Corelib.Init.Datatypes.length)),
+Qed. <RESPONSE_1> <STATE_IN_PROGRESS> <GOAL_1> <HYP_1> x <HYP_2> Ind(Corelib.Init.Datatypes.nat,0) <HYP_3> <HYP_1> y <HYP_2> Ind(Corelib.Init.Datatypes.nat,0) <HYP_3> <HYP_1> H <HYP_2> (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0) (Cst((Corelib.Init.Datatypes.length)) A (Cst((Corelib.Lists.ListDef.sk,
+Qed. <RESPONSE_1> <STATE_IN_PROGRESS> <GOAL_1> <HYP_1> x <HYP_2> Ind(Corelib.Init.Datatypes.nat,0) <HYP_3> <HYP_1> y <HYP_2> Ind(Corelib.Init.Datatypes.nat,0) <HYP_3> <HYP_1> H <HYP_2> (Ind(Corelib.Init.Logic.eq,0) Ind(Corelib.Init.Datatypes.nat,0) (Cst((Corelib.Init.Nat.add)) x y) Constr(Corelib.Init.Datatypes.nat,0,1)) <HYP_3> <HYP_1> H0 ,
+]
+topk: [Qed. <RESPONSE_3>,
+Qed. <RESPONSE_3>,
+Qed. <RESPONSE_3>,
+Qed. <RESPONSE_3>,
+Qed. <RESPONSE_3>,
+]
+topp: [Qed. <RESPONSE_3>,
+Qed. <RESPONSE_3>,
+Qed. <RESPONSE_3>,
+Qed. <RESPONSE_3>,
+Qed. <RESPONSE_3>,
+]

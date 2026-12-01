@@ -1,0 +1,36 @@
+beam: [apply Nat.compare_le_r. <RESPONSE_3>,
+apply Nat.compare_add_r. <RESPONSE_3>,
+apply Nat.compare_succ_r. <RESPONSE_3>,
+apply Nat.succ_le_r. <RESPONSE_3>,
+apply Nat.compare_assoc,Hn_r. <RESPONSE_3>,
+]
+topk: [apply Nat.compare_alt_r. <RESPONSE_3>,
+apply Nat.mul_add_r. <RESPONSE_3>,
+apply odd_n'). <RESPONSE_3>,
+apply even_n0. <RESPONSE_3>,
+apply (U, ((Cst((Corelib.Init. <RESPONSE_3>,
+]
+topp: [apply Nat.compare_le_r. <RESPONSE_3>,
+apply Nat.compare_le_r. <RESPONSE_3>,
+apply Nat.compare_le_r. <RESPONSE_3>,
+apply Nat.compare_le_r. <RESPONSE_3>,
+apply Nat.compare_le_r. <RESPONSE_3>,
+]
+beam: [apply Nat.compare_le_r. <RESPONSE_3>,
+apply Nat.compare_add_r. <RESPONSE_3>,
+apply Nat.compare_succ_r. <RESPONSE_3>,
+apply Nat.succ_le_r. <RESPONSE_3>,
+apply Nat.compare_assoc,Hn_r. <RESPONSE_3>,
+]
+topk: [apply Nat.compare_alt_r. <RESPONSE_3>,
+apply Nat.mul_add_r. <RESPONSE_3>,
+apply odd_n'). <RESPONSE_3>,
+apply even_n0. <RESPONSE_3>,
+apply (U, ((Cst((Corelib.Init. <RESPONSE_3>,
+]
+topp: [apply Nat.compare_le_r. <RESPONSE_3>,
+apply Nat.compare_le_r. <RESPONSE_3>,
+apply Nat.compare_le_r. <RESPONSE_3>,
+apply Nat.compare_le_r. <RESPONSE_3>,
+apply Nat.compare_le_r. <RESPONSE_3>,
+]

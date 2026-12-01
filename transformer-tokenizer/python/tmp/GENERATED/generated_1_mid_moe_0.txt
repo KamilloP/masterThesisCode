@@ -1,0 +1,9 @@
+beam: [<RESPONSE_3>,
+apply Nat. <RESPONSE_3>,
+]
+topk: [<RESPONSE_3>,
+<RESPONSE_3>,
+]
+topp: [<RESPONSE_3>,
+<RESPONSE_3>,
+]

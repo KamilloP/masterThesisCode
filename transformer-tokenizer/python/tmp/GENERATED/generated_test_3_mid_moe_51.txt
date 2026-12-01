@@ -1,0 +1,36 @@
+beam: [now apply le_alt_Odd_Odd_r, <- & Hq-S (Ind(out.Nat.eq,0) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Init.eq,0) (Ind(Corelib.Init.Datatypes.Acc,0) (Ind(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.,
+now apply le_alt_Odd_Odd_r, <- & Hq-S (Ind(out.Nat.eq,0) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Init.le,0) (Ind(Corelib.Init.Datatypes.Acc,0) (Ind(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.,
+now apply le_alt_Odd_Odd_r, <- & Hq-S (Ind(out.Nat.eq,0) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Init.eq,0) (Ind(Corelib.Init.Datatypes.Acc,0) (Ind(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((out.,
+now apply le_alt_Odd_Odd_r, <- & Hq-S (Ind(out.Nat.eq,0) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Init.le,0) (Ind(Corelib.Init.Datatypes.Acc,0) (Ind(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((out.,
+now apply le_alt_Odd_Odd_r, <- & Hq-S (Ind(out.Nat.eq,0) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Init.eq,0) (Ind(Corelib.Init.Datatypes.Acc,0) (Ind(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.,
+]
+topk: [+ exists n)) as (Constr(Corelib.Init.Datatypes.nat,0) ->; intros def_assoc. <RESPONSE_3>,
+inversion Hn. <RESPONSE_3>,
+inversion_ind; in divmod as (Constr(n2; apply & HOS (Ind(out. <RESPONSE_3>,
+inversion_succ_dec n) as (S_double (Ind(S (Cst((Corelib.Init.Init.Datatypes. <RESPONSE_3>,
+now apply IHn0 intro HO b). <RESPONSE_3>,
+]
+topp: [+ exists k; assumption. <RESPONSE_3>,
++ exists k; assumption. <RESPONSE_3>,
++ exists k; assumption. <RESPONSE_3>,
++ exists k; assumption. <RESPONSE_3>,
++ exists k; assumption. <RESPONSE_3>,
+]
+beam: [now apply le_alt_Odd_Odd_r, <- & Hq-S (Ind(out.Nat.eq,0) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Init.eq,0) (Ind(Corelib.Init.Datatypes.Acc,0) (Ind(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.,
+now apply le_alt_Odd_Odd_r, <- & Hq-S (Ind(out.Nat.eq,0) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Init.le,0) (Ind(Corelib.Init.Datatypes.Acc,0) (Ind(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.,
+now apply le_alt_Odd_Odd_r, <- & Hq-S (Ind(out.Nat.eq,0) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Init.eq,0) (Ind(Corelib.Init.Datatypes.Acc,0) (Ind(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((out.,
+now apply le_alt_Odd_Odd_r, <- & Hq-S (Ind(out.Nat.eq,0) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Init.le,0) (Ind(Corelib.Init.Datatypes.Acc,0) (Ind(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((out.,
+now apply le_alt_Odd_Odd_r, <- & Hq-S (Ind(out.Nat.eq,0) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Init.eq,0) (Ind(Corelib.Init.Datatypes.Acc,0) (Ind(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.,
+]
+topk: [+ exists n)) as (Constr(Corelib.Init.Datatypes.nat,0) ->; intros def_assoc. <RESPONSE_3>,
+inversion Hn. <RESPONSE_3>,
+inversion_ind; in divmod as (Constr(n2; apply & HOS (Ind(out. <RESPONSE_3>,
+inversion_succ_dec n) as (S_double (Ind(S (Cst((Corelib.Init.Init.Datatypes. <RESPONSE_3>,
+now apply IHn0 intro HO b). <RESPONSE_3>,
+]
+topp: [+ exists k; assumption. <RESPONSE_3>,
++ exists k; assumption. <RESPONSE_3>,
++ exists k; assumption. <RESPONSE_3>,
++ exists k; assumption. <RESPONSE_3>,
++ exists k; assumption. <RESPONSE_3>,
+]

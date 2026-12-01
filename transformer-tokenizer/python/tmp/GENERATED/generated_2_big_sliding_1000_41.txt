@@ -1,0 +1,18 @@
+beam: [now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.mul_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_assoc, <-(Corelib.Init.Datatypes.nat,0) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_assoc, <-(Corelib.Init.Datatypes.nat,0) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) Constr(Corelib.Init.Datatypes.nat,0,1)))) (,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_assoc, <-(Corelib.Init.Datatypes.nat,0) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) x,
+]
+topk: [now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+]
+topp: [now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+now rewrite Nat.add_assoc, <-Nat.add_assoc; apply Nat.le_add_l. <RESPONSE_3>,
+]

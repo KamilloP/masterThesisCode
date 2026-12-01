@@ -1,0 +1,18 @@
+beam: [destr_bool; tauto. <RESPONSE_3>,
+destr_bool. <RESPONSE_3>,
+tauto. <RESPONSE_3>,
+destr_bool; auto. <RESPONSE_3>,
+destr_bool; trivial. <RESPONSE_3>,
+]
+topk: [destr_bool. <RESPONSE_3>,
+reflexivity. <RESPONSE_3>,
+leflexivity. <RESPONSE_3>,
+intros bb; destruct a; auto. <RESPONSE_3>,
+split; tauto. <RESPONSE_3>,
+]
+topp: [destr_bool; tauto. <RESPONSE_3>,
+destr_bool; tauto. <RESPONSE_3>,
+destr_bool; tauto. <RESPONSE_3>,
+destr_bool; tauto. <RESPONSE_3>,
+destr_bool; tauto. <RESPONSE_3>,
+]

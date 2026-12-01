@@ -1,0 +1,9 @@
+beam: [Qed. <RESPONSE_3>,
+Qed. (Cst((Corelib.Init.Nat.add_distr_l (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.,
+]
+topk: [Qed. <RESPONSE_3>,
+Qed. <RESPONSE_3>,
+]
+topp: [Qed. <RESPONSE_3>,
+Qed. <RESPONSE_3>,
+]

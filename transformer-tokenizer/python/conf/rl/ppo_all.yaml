@@ -1,0 +1,18 @@
+# Generation details:
+max_size: 100
+nr_of_generated: 1
+K: 1000
+# Rewards:
+proof_reward: 2.5
+subproof_reward: 0.5
+progress_reward: -0.01
+error_reward: -2.5
+proof_admitted_reward: 0.25
+# Loss parameters:
+gamma: 0.99
+lam: 0.95
+clip_eps: 0.2
+vf_coef: 0.4
+ent_coef: 0.02
+lr: 0.0001
+max_grad_norm: 0.5

@@ -1,0 +1,18 @@
+beam: [rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.mul_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_assoc,Corelib. <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Corelib.Init.Datatypes. <RESPONSE_3>,
+rewrite <-(Nat.mul_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+]
+topk: [rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+]
+topp: [rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_1_r (y + _)), <-(Nat.add_1_r x). <RESPONSE_3>,
+]

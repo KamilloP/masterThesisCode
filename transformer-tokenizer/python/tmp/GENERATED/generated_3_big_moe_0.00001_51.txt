@@ -1,0 +1,18 @@
+beam: [rewrite <-(Nat.add_1_1_r (Cst((Corelib.Init.Nat.add_m,Corelib.Init.Init.Datatypes.nat,0,2) (Constr(Nat.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add,
+rewrite <-(Nat.add_1_1_r (Cst((Corelib.Init.Nat.add_m,Corelib.Init.Init.Datatypes.nat,0,2) (Constr(Nat.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.mul)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add,
+rewrite <-(Nat.add_1_1_r (Cst((Corelib.Init.Nat.add_m,Corelib.Init.Init.Datatypes.nat,0,2) (Constr(Nat.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Nat.mul)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add,
+rewrite <-(Nat.add_1_1_r (Cst((Corelib.Init.Nat.add_m,Corelib.Init.Init.Datatypes.nat,0,2) (Constr(Nat.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Constr(Nat.Init.Datatypes.nat,
+rewrite <-(Nat.add_1_1_r (Cst((Corelib.Init.Nat.add_m,Corelib.Init.Init.Datatypes.nat,0,2) (Constr(Nat.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.mul,
+]
+topk: [rewrite <-(Nat.add_1_1_1_sub_0_l (q _)) (Constr(Nat.add)) (Constr(Nat.add)) (Constr(Nat.Init.Nat.nat,0) Constr(Nat.mul)) (Cst((Corelib.Init.Nat.mul)) (Constr(Nat.add)) (Constr(Nat.sub)) (Constr(Corelib.Init.Datatypes.prod,0) (Cst((Corelib.Init.Init.Init.testbit)),
+rewrite Nat.mul_Nat.add_mono_mono. <RESPONSE_3>,
+rewrite Nat.mul_Nat.mul_mono_mono.Nat.add_m (Constr(Nat.mul)) (Cst((Corelib.Nat.mul)) (Constr(Nat.add)) y (Constr(Nat.double)) #2 #1)) (Cst((Corelib.Init.Init.iff)) (Cst((Corelib.Init.Init.add)) (Constr(Nat.add)) (Constr(Corelib.Init.Datatypes.nat,0,2) x) (Cst((,
+rewrite <-(Nat.add_1_mono_mono.lt)), <-(Nat.add_0_r x). <RESPONSE_3>,
+rewrite <-(Nat.add_2 1; [Ev)) x) as [|x]; [ + 1) * <RESPONSE_1> <STATE_IN_PROGRESS> <GOAL_1> eqb)) (Cst((Corelib.Nat.add,Corelib.Init.Nat.Init.Datatypes.nat,0) Prop) (Cst((Corelib.Init.add)) (Cst((out.Arith.Nat.div2)); rewrite <-Nat.add)) (Cst((Corelib.Init.Nat.add,Corelib.Init.,
+]
+topp: [rewrite <-(Nat.add_1_1_r (Cst((Corelib.Init.Nat.add_m,Corelib.Init.Init.Datatypes.nat,0,2) (Constr(Nat.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add,
+rewrite <-(Nat.add_1_1_r (Cst((Corelib.Init.Nat.add_m,Corelib.Init.Init.Datatypes.nat,0,2) (Constr(Nat.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add,
+rewrite <-(Nat.add_1_1_r (Cst((Corelib.Init.Nat.add_m,Corelib.Init.Init.Datatypes.nat,0,2) (Constr(Nat.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add,
+rewrite <-(Nat.add_1_1_r (Cst((Corelib.Init.Nat.add_m,Corelib.Init.Init.Datatypes.nat,0,2) (Constr(Nat.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add,
+rewrite <-(Nat.add_1_1_r (Cst((Corelib.Init.Nat.add_m,Corelib.Init.Init.Datatypes.nat,0,2) (Constr(Nat.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add)) (Cst((Corelib.Init.Nat.add,
+]

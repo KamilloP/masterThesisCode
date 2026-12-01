@@ -1,0 +1,9 @@
+beam: [Qed. <RESPONSE_3>,
+Qed. <RESPONSE_1> <STATE_IN_PROGRESS> <GOAL_1> <HYP_1> n <HYP_2> Ind(Corelib.Init.Datatypes.nat,0) <HYP_3> <HYP_1> H <HYP_2> forall n:Ind(Corelib.Init.Datatypes.nat,0), (Cst((Corelib.Init.Logic.iff)) (Cst((out.Arith.PeanoNat.Nat.Even)) (Cst((out.to.PeanoNat.Nat.OddT)) #1)) <HYP_3> <GOAL_2> (Cst((Corelib.Init.Logic.not)) (Cst((,
+]
+topk: [Qed. <RESPONSE_3>,
+Qed. <RESPONSE_3>,
+]
+topp: [Qed. <RESPONSE_3>,
+Qed. <RESPONSE_3>,
+]

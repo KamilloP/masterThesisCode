@@ -1,0 +1,36 @@
+beam: [split; n) as [|? Hq - * * <HYP_1> Hq - Odd_alt_1 ].Init.Datatypes.nat,0,2) (Ind(Corelib.Init.Datatypes.nat,0,2) (Ind(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Logic.iff)) (Cst((Corelib.Init.Peano.lt)) (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Peano.lt)),
+split; n) as [|? Hq - * * <HYP_1> Hq - Odd_alt_1 ].Init.Datatypes.nat,0,2) (Ind(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Datatypes.lt)) (Cst((Corelib.Init.Peano.lt)) (Cst((Corelib.Init.Peano.lt)) (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Peano.lt)),
+split; n) as [|? Hq - * * <HYP_1> Hq - Odd_alt_1 ].Init.Datatypes.nat,0,2) (Ind(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Datatypes.lt)) (Cst((Corelib.Init.Peano.lt)) (Cst((Corelib.Init.Peano.lt)) (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Datatypes.lt)),
+split; n) as [|? Hq - * * <HYP_1> Hq - Odd_alt_1 ].Init.Datatypes.nat,0,2) (Ind(Corelib.Init.Datatypes.nat,0,2) (Ind(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Logic.iff)) (Cst((Corelib.Init.Peano.lt)) (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Peano.gt)),
+split; n) as [|? Hq - * * <HYP_1> Hq - Odd_alt_1 ].Init.Datatypes.nat,0,2) (Ind(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Datatypes.lt)) (Cst((Corelib.Init.Peano.lt)) (Cst((Corelib.Init.Peano.lt)) (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Peano.gt)),
+]
+topk: [now apply Nat.n_succ_comm, <- Nat. * <RESPONSE_1> <STATE_IN_PROGRESS> <GOAL_1> <HYP_1> P <HYP_2> (Ind(Corelib.Init.Datatypes.nat,0) -> Ind(Corelib.Init.Datatypes.nat,0) (Cst((Corelib.Init.Logic.iff)) (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Logic.not)) #1)) <GOAL_3> <RESPONSE_2> + inversion_succ_succ_specT; auto.,
+apply (0, x; auto. <RESPONSE_3>,
+rewrite Nat.n_alt_me (S). <RESPONSE_3>,
+now f_succ_succ_succ_1 + * <HYP_3> & H2; apply + <RESPONSE_1> <STATE_IN_PROGRESS> Odd <RESPONSE_1> <STATE_IN_PROGRESS> <GOAL_1> <HYP_1> P <HYP_2> Ind(Corelib.Init.Datatypes.Init.Datatypes.lt)) (Cst((Corelib.Init.not)) (Cst((Corelib.Init.Logic.iff)) (Ind(Corelib.Init.Datatypes.prod,0) (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst,
+now apply Nat.add_succ_refl, <- Nat. <RESPONSE_3>,
+]
+topp: [now apply Nat.n0 IH, * IHk. <RESPONSE_3>,
+now apply Nat.n0 IH, * IHk. <RESPONSE_3>,
+now apply Nat.n0 IH, * IHk. <RESPONSE_3>,
+now apply Nat.n0 IH, * IHk. <RESPONSE_3>,
+now apply Nat.n0 IH, * IHk. <RESPONSE_3>,
+]
+beam: [split; n) as [|? Hq - * * <HYP_1> Hq - Odd_alt_1 ].Init.Datatypes.nat,0,2) (Ind(Corelib.Init.Datatypes.nat,0,2) (Ind(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Logic.iff)) (Cst((Corelib.Init.Peano.lt)) (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Peano.lt)),
+split; n) as [|? Hq - * * <HYP_1> Hq - Odd_alt_1 ].Init.Datatypes.nat,0,2) (Ind(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Datatypes.lt)) (Cst((Corelib.Init.Peano.lt)) (Cst((Corelib.Init.Peano.lt)) (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Peano.lt)),
+split; n) as [|? Hq - * * <HYP_1> Hq - Odd_alt_1 ].Init.Datatypes.nat,0,2) (Ind(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Datatypes.lt)) (Cst((Corelib.Init.Peano.lt)) (Cst((Corelib.Init.Peano.lt)) (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Datatypes.lt)),
+split; n) as [|? Hq - * * <HYP_1> Hq - Odd_alt_1 ].Init.Datatypes.nat,0,2) (Ind(Corelib.Init.Datatypes.nat,0,2) (Ind(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Logic.iff)) (Cst((Corelib.Init.Peano.lt)) (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Peano.gt)),
+split; n) as [|? Hq - * * <HYP_1> Hq - Odd_alt_1 ].Init.Datatypes.nat,0,2) (Ind(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Datatypes.lt)) (Cst((Corelib.Init.Peano.lt)) (Cst((Corelib.Init.Peano.lt)) (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Peano.gt)),
+]
+topk: [now apply Nat.n_succ_comm, <- Nat. * <RESPONSE_1> <STATE_IN_PROGRESS> <GOAL_1> <HYP_1> P <HYP_2> (Ind(Corelib.Init.Datatypes.nat,0) -> Ind(Corelib.Init.Datatypes.nat,0) (Cst((Corelib.Init.Logic.iff)) (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst((Corelib.Init.Logic.not)) #1)) <GOAL_3> <RESPONSE_2> + inversion_succ_succ_specT; auto.,
+apply (0, x; auto. <RESPONSE_3>,
+rewrite Nat.n_alt_me (S). <RESPONSE_3>,
+now f_succ_succ_succ_1 + * <HYP_3> & H2; apply + <RESPONSE_1> <STATE_IN_PROGRESS> Odd <RESPONSE_1> <STATE_IN_PROGRESS> <GOAL_1> <HYP_1> P <HYP_2> Ind(Corelib.Init.Datatypes.Init.Datatypes.lt)) (Cst((Corelib.Init.not)) (Cst((Corelib.Init.Logic.iff)) (Ind(Corelib.Init.Datatypes.prod,0) (Constr(Corelib.Init.Datatypes.nat,0,2) (Cst,
+now apply Nat.add_succ_refl, <- Nat. <RESPONSE_3>,
+]
+topp: [now apply Nat.n0 IH, * IHk. <RESPONSE_3>,
+now apply Nat.n0 IH, * IHk. <RESPONSE_3>,
+now apply Nat.n0 IH, * IHk. <RESPONSE_3>,
+now apply Nat.n0 IH, * IHk. <RESPONSE_3>,
+now apply Nat.n0 IH, * IHk. <RESPONSE_3>,
+]

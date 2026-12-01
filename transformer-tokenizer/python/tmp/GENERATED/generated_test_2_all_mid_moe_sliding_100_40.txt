@@ -1,0 +1,18 @@
+beam: [now apply Pos.iter_succ. <RESPONSE_3>,
+now apply Pos.iter_swap_gen. <RESPONSE_3>,
+now apply Pos.size_length_lt. <RESPONSE_3>,
+now apply Pos.size_le. <RESPONSE_3>,
+now apply Pos.size_length_le. <RESPONSE_3>,
+]
+topk: [now apply Pos.iter_succ. <RESPONSE_3>,
+now apply Pos.iter_succ. <RESPONSE_3>,
+now apply Pos.iter_succ. <RESPONSE_3>,
+simpl. <RESPONSE_3>,
+now apply Pos.iter_succ. <RESPONSE_3>,
+]
+topp: [now apply Pos.iter_succ. <RESPONSE_3>,
+now apply Pos.iter_succ. <RESPONSE_3>,
+now apply Pos.iter_succ. <RESPONSE_3>,
+now apply Pos.iter_succ. <RESPONSE_3>,
+now apply Pos.iter_succ. <RESPONSE_3>,
+]

@@ -1,0 +1,19 @@
+defaults:
+  - model: small
+  - tokenizer: small
+  - wandb: enabled
+  - generation: std
+  - rl: ppo
+  - _self_
+
+lr: 0.001
+num_epochs: 10
+# model_path: models/model.npz
+load_model: false
+
+input_folder: ../_opam/lib/coq/user-contrib/Stdlib/Arith/
+coq_filename: tmp/out.v
+
+damping_factor: 0.85
+
+seed: 42

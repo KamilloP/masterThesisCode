@@ -1,0 +1,19 @@
+defaults:
+  - model: mid_moe_sliding_100
+  - rl: ppo_all.yaml
+  - tokenizer: small
+  - wandb: enabled
+
+num_epochs: 3
+iterations: 1
+steps_batch: 8
+steps_batch_old: 256
+use_shared: false
+# model_path: models/model.npz
+load_model: true
+
+coq_filename: tmp/out.v
+input_folder: tmp/PArith_fixed
+
+seed: 42
+model_save_freq: 2
